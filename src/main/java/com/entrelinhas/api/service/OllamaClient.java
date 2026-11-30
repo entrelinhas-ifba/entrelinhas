@@ -6,6 +6,8 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestClient;
 
+import java.util.Map;
+
 @Service
 public class OllamaClient {
 
@@ -25,8 +27,13 @@ public class OllamaClient {
 
         System.out.println("Enviando prompt para o Ollama...");
 
+        Map<String, Object> options = Map.of(
+                "temperature", 0.1,
+                "num_ctx", 8192
+        );
+
         OllamaRequest request =
-                new OllamaRequest(model, prompt, false);
+                new OllamaRequest(model, prompt, false, "json", options);
 
         OllamaResponse response =
                 restClient.post()

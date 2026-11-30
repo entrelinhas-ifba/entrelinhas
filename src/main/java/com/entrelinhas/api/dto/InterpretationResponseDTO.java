@@ -23,4 +23,8 @@ public class InterpretationResponseDTO {
 
     private String textoOriginal;
 
+    private String contextoExterno;
+
+    private String observacoes;
+
 }

@@ -1,0 +1,246 @@
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O resumo distorce eventos centrais. O casamento não foi cancelado explicitamente: um jinn teria possuído Nana uma semana antes, e o 'estupor' é na verdade uma crise convulsiva descrita em detalhe (queda, espuma, olhos revirados). A clareira é vista como 'especial', mas Jalil a comparou à cadeia (ironia da Nana). Ignora a imaginação de Mariam, o tom melancólico e a ironia da 'toca de ratos'. O tema é vago. A redação é clara, mas o conteúdo é impreciso.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que Nana foi feliz uma única vez e quase se casou com um rapaz de Shindand.",
+"Linguagem clara, objetiva e bem estruturada no formato JSON.",
+"Menciona a comparação com a cadeia e o jinn, ainda que de forma imprecisa."
+],
+"pontos_fracos": [
+"Afirma que o casamento foi 'cancelado', informação não declarada no trecho.",
+"Descreve a crise de Nana como 'estupor', omitindo convulsões, espuma e a explicação do jinn.",
+"Interpreta a clareira como 'local especial', invertendo o tom irônico e crítico da passagem.",
+"Omite a perspectiva de Mariam imaginando a mãe noiva e a riqueza de detalhes culturais (hena, shahnai, dohol).",
+"Tema e intenção do autor genéricos e redundantes, sem aprofundar felicidade frustrada, estigma da doença ou a relação com Jalil.",
+"Não aborda contexto cultural ou histórico (Afeganistão, crenças em jinns)."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 3,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação trata o ruído do OCR ('Mir AXDAI RIyDEr 101') como se fosse o nome do morto, repetindo-o três vezes sem questionar. O trecho indica apenas 'chamado Mir... Encontrado morto', sugerindo um nome truncado. Chamar 'manifestação' de reação popular à morte é uma inferência não confirmada pelo texto. Omite os detalhes de Fariba grávida, a mulher de cabelo arroxeado e Tariq, além do contraste com Mariam e Rashid, que ficam em casa. Redação clara, mas conteúdo superficial e impreciso.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que a cena mostra vizinhos circulando e comentando o assunto em Cabul.",
+"Percebe que Mariam e Rashid não se juntam aos vizinhos.",
+"Intenção do autor plausível ao destacar o cotidiano e a reação coletiva em vez do morto.",
+"Estrutura JSON organizada e linguagem simples."
+],
+"pontos_fracos": [
+"Copia como nome próprio um trecho corrompido pelo OCR, sem sinalizar a incerteza.",
+"Estabelece vínculo causal entre a morte e a manifestação que o texto não afirma, já que a manifestação ocorre dois dias depois.",
+"Omite personagens e detalhes relevantes: Fariba grávida, a mulher nova no bairro, o menino Tariq e o rádio de pilha.",
+"Não explora o contraste entre a agitação da vizinhança e o isolamento de Mariam e Rashid.",
+"Não oferece contexto histórico ou político de Cabul, essencial para entender a manifestação.",
+"Ideias principais redundantes (primeira e segunda se sobrepõem) e tema pouco desenvolvido."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta o eixo central do trecho (felicidade ligada a atividades virtuosas, permanência e vicissitudes), sem inventar fatos. Porém é redundante e superficial: o resumo, o tema e a intenção repetem a mesma ideia. Omite o paradoxo de só chamar alguém de feliz após a morte, a imagem do camaleão, o papel da fortuna e a durabilidade das atividades virtuosas. O 'ideiasPrincipais' vem vazio. Não identifica a obra (Ética a Nicômaco, Aristóteles) nem o contexto filosófico. Redação clara, mas pouco útil.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente o tema central: felicidade e sua relação com a virtude.",
+"Evita inventar informações e mantém coerência com o trecho.",
+"Linguagem clara e objetiva.",
+"Reconhece a tensão entre as vicissitudes da vida e a permanência da felicidade."
+],
+"pontos_fracos": [
+"O campo ideiasPrincipais está vazio, falha estrutural significativa.",
+"Resumo, tema e intenção do autor são praticamente repetições entre si.",
+"Omite o paradoxo central de chamar alguém de feliz só depois da vida, e a metáfora do camaleão.",
+"Não explica o papel da fortuna nem a ideia de que atividades virtuosas são as mais duradouras.",
+"Não contextualiza a obra, o autor ou a tradição filosófica (Aristóteles, Ética a Nicômaco, eudaimonia).",
+"Afirma que a felicidade 'permite manter a nobreza', simplificando o argumento, que trata essa nobreza como efeito das atividades virtuosas."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "A interpretação capta fielmente o núcleo do trecho (virtude como mediania entre excesso e falta, disposição de caráter ligada à escolha) sem inventar informações. Porém é superficial e repetitiva: resumo e ideias principais se sobrepõem. Omite a assimetria entre errar de muitas formas e acertar de uma só, a mediania relativa a nós determinada pela sabedoria prática, e as exceções (adultério, roubo, assassinato) que não admitem meio-termo. Isso torna a afirmação de que a virtude é sempre meio-termo incompleta. Não contextualiza Aristóteles nem a Ética a Nicômaco.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a tese central: a virtude como meio-termo entre dois vícios, um por excesso e outro por falta.",
+"Não inventa informações e mantém coerência com o conteúdo do trecho.",
+"Linguagem clara, objetiva e bem estruturada.",
+"Preenche todos os campos, incluindo ideiasPrincipais, com itens pertinentes."
+],
+"pontos_fracos": [
+"Omite que há ações e paixões (adultério, roubo, assassinato, inveja) que não admitem meio-termo, nuance central do trecho.",
+"Não menciona o papel do princípio racional e do homem dotado de sabedoria prática na determinação da mediania.",
+"Ignora a ideia de que errar é fácil e acertar é difícil, ilustrada pela metáfora do alvo.",
+"Ideias principais redundantes (primeira e quarta praticamente iguais) e tema genérico.",
+"Não contextualiza a obra, o autor ou a tradição filosófica (Aristóteles, Ética a Nicômaco, pitagóricos).",
+"Usa 'término médio' em vez do termo técnico 'mediania', e a intenção do autor é pouco aprofundada."
+],
+"score_final": 3
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 3,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O resumo acerta a sequência principal (venda do couro, imitação dos camponeses, acusação e condenação), mas distorce pontos centrais. A 'baixa demanda' ignora que o prefeito armou a situação com a criada e que o camponesinho enganou os vizinhos. O pastor 'que havia tentado abraçá-lo' é inventado: o texto fala do padre que estivera com a esposa do moleiro. O tema é confuso e a moral, centrada na ganância, ignora a astúcia do protagonista. A redação é compreensível, mas o conteúdo é impreciso.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Reconstitui corretamente a sequência básica: venda do couro, imitação pelos camponeses, acusação e condenação à morte.",
+"Identifica a ganância dos camponeses como elemento relevante da narrativa.",
+"Linguagem compreensível e estrutura JSON completa, com todos os campos preenchidos."
+],
+"pontos_fracos": [
+"Afirma que o pastor 'havia tentado abraçá-lo', informação inventada que confunde o episódio do padre com o pastor.",
+"Atribui o fracasso a 'baixa demanda e baixa oferta de preço', sem explicar a manipulação do prefeito e a mentira do camponesinho sobre a venda.",
+"Omite o desfecho da cena (o pedido ao padre, a recusa gritada e a entrada do pastor com as ovelhas) e a referência ao moleiro.",
+"Tema 'Atrapalhada de confiança' é confuso e mal formulado.",
+"Intenção e ideias principais genéricas ('confiança em excesso', 'falta de conhecimento') sem base no texto e sem reconhecer a astúcia do protagonista.",
+"Não menciona o gênero (conto popular/fábula, provavelmente dos Irmãos Grimm, 'O Camponesinho') nem contextualiza a tradição do conto de esperteza."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O resumo capta a sequência geral (maçã envenenada, velório, caixão de vidro, príncipe), mas contém erro factual: afirma que os anões 'a enterraram', quando o texto diz que decidiram não enterrá-la. Contradiz-se ao dizer que a enterraram e depois que não a enterraram no chão frio. Omite a trama da rainha, o espelho, a maçã com um lado envenenado e a aparência viva de Branca de Neve. A intenção do autor é circular e a citação do espelho não sustenta a conclusão. Redação clara, mas pouco útil.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Reconstitui corretamente a sequência básica: maçã envenenada, morte aparente, caixão de vidro e chegada do príncipe.",
+"Percebe o tratamento respeitoso e terno dos anões com Branca de Neve.",
+"Linguagem clara, objetiva e com todos os campos preenchidos."
+],
+"pontos_fracos": [
+"Afirma que os anões 'a enterraram', contradizendo o texto e a própria frase seguinte do resumo.",
+"Omite o papel da rainha (a velha disfarçada), o espelho e o engano da maçã com um lado envenenado.",
+"Não explora a ambiguidade entre morte e sono: bochechas rosadas, aparência de viva e 'branca como a neve, vermelha como o sangue e negra como o ébano'.",
+"Tema e intenção do autor são tautológicos ('a morte e como os anões a velam') e a citação do espelho não os sustenta.",
+"Não menciona a vaidade e a inveja da rainha, nem o contraste entre a maldade dela e a bondade dos anões.",
+"Não identifica o gênero (conto de fadas dos Irmãos Grimm) nem contextualiza motivos como o caixão de vidro e o resgate pelo príncipe."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 1,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 3,
+"completude": 2,
+"utilidade": 1
+},
+"justificativa": "O resumo inverte os papéis: diz que o irmão rico foi ajudado pelo rei e que o pobre é o invejoso. No texto, o irmão pobre (hortelão) recebe a fortuna e o irmão rico, movido pela inveja, leva o presente. O nabo é dado pelo rei como retribuição, não como presente do invejoso. Afirma que 'o irmão' é pego e abandonado, quando é o hortelão inocente, vítima da emboscada. A moral é genérica e 'ideiasPrincipais' vem vazio.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica a inveja e a ambição como motores da trama.",
+"Menciona corretamente a contratação de sicários e a emboscada.",
+"Tema genérico, mas compatível com o texto."
+],
+"pontos_fracos": [
+"Inverte os papéis dos irmãos: atribui a riqueza inicial e a inveja ao irmão errado.",
+"Diz que o invejoso apresenta um nabo ao rei; na verdade o rei lhe devolve o nabo como retribuição.",
+"Confunde a vítima da emboscada (o hortelão) com o irmão traidor.",
+"Omite a falsa história do tesouro escondido e a interrupção dos assassinos pelo cavalo que se aproxima.",
+"O campo ideiasPrincipais está vazio, falha estrutural significativa.",
+"Não menciona o gênero (conto popular dos Irmãos Grimm, 'O Nabo') nem o contexto da tradição.",
+"Intenção do autor sugere que a ajuda do rei 'muda o destino', sem fundamento e sem notar a ironia do nabo."
+],
+"score_final": 1
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto OCR mistura dois trechos: redes neurais (camadas, FNN, CNN, RNN) e IA aplicada à análise literária (NLP, grandes corpora). A interpretação funde os dois, atribuindo à rede neural a compreensão da literatura, o que o texto não afirma: a análise literária é associada à IA e ao NLP. Omite a estrutura das redes, os tipos e a comparação entre métodos tradicionais e IA. O campo ideiasPrincipais está vazio. Redação clara, porém superficial e imprecisa. Não sinaliza a quebra do OCR.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica a ideia geral de que a IA permite analisar grandes volumes de texto e revelar padrões não óbvios.",
+"Linguagem clara e objetiva.",
+"Não inventa fatos externos ao texto, apenas distorce a relação entre os trechos."
+],
+"pontos_fracos": [
+"Funde dois assuntos distintos (arquitetura de redes neurais e IA na análise literária) em um tema único, sem apoio no texto.",
+"Atribui a redes neurais e deep learning a compreensão da literatura, quando o trecho liga essa aplicação à IA e ao NLP.",
+"Omite camadas (entrada, ocultas, saída), tipos de redes (feedforward, CNN, RNN) e aplicações como visão computacional e reconhecimento de fala.",
+"Ignora o contraste entre leitura manual tradicional e análise computacional, e o papel do NLP (temas, motivos, estilo).",
+"O campo ideiasPrincipais está vazio, falha estrutural significativa.",
+"Não sinaliza que o OCR mostra uma quebra entre dois trechos distintos, nem contextualiza o campo das humanidades digitais."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 1,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 3,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação lê o trecho de forma literal e o distorce. Chama de autobiografia um romance narrado por um defunto autor (Brás Cubas, Machado de Assis). Diz que ele 'se preparou para morrer' e que a morte é 'comemorada' com discurso, quando o texto é irônico: poucos amigos, chuva, elogio fúnebre vazio. A tese de 'viver intensamente sem arrependimentos' não tem base. Ignora a ironia, o método narrativo, Moisés e Hamlet. Redação compreensível, mas conteúdo equivocado.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a morte em Catumbi, a presença de onze amigos e o discurso fúnebre.",
+"Linguagem compreensível e todos os campos preenchidos, incluindo ideiasPrincipais.",
+"Reconhece que o narrador adota um método diferente de narrar."
+],
+"pontos_fracos": [
+"Classifica o texto como autobiografia, ignorando a ficção do 'defunto autor' que narra depois de morto.",
+"Afirma que o narrador 'se preparou para morrer', informação inexistente no trecho.",
+"Diz que a morte é 'comemorada', quando o discurso é um elogio vazio e a cena é irônica: só onze amigos, sem cartas nem anúncios, sob chuva.",
+"Tema e intenção ('viver intensamente, sem arrependimentos') são inventados; o trecho expressa ironia e crítica social, não otimismo vital.",
+"Omite a sátira ao elogio fúnebre interesseiro, o legado das vinte apólices ao 'fiel amigo' e as referências a Moisés e ao 'undiscovered country' de Hamlet.",
+"Não identifica a obra (Memórias Póstumas de Brás Cubas), o autor (Machado de Assis) nem o contexto realista e irônico do século XIX."
+],
+"score_final": 1
+}
