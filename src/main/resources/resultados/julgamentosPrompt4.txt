@@ -283,3 +283,1187 @@
 ],
 "score_final": 2
 }
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 2
+},
+"justificativa": "A interpretação é genérica e deixa de lado quase todo o conteúdo do trecho. Afirma que Nana e Mariam têm uma 'infância' marcada por memórias, mas o texto trata da vida adulta de Nana: o quase-casamento aos 15 anos, a crise convulsiva atribuída a um jinn e a amargura com Jalil. Não menciona a toca de ratos, a hena, o jinn nem a epilepsia, e o tema 'memória e infância' é vago. A linguagem é clara, mas pouco útil.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Identifica corretamente que Nana quase se casou e que o casamento não se realizou.",
+"Reconhece, ainda que de forma vaga, que Nana sofre de uma doença.",
+"O ruído inicial do OCR ('MONLALMMTAS YT E') não contaminou o resumo."
+],
+"pontos_fracos": [
+"Enquadra o trecho como 'infância de Nana e Mariam', quando a narrativa trata da juventude de Nana aos 15 anos e do olhar de Mariam sobre a mãe.",
+"Omite o episódio de Jalil e da clareira, a imagem do 'carcereiro' e a expressão 'toca de ratos', que revelam o ressentimento de Nana e a condição de exílio das duas.",
+"Não menciona o jinn, a crise convulsiva descrita em detalhe nem o significado cultural da possessão, essenciais para entender a cena.",
+"Ignora o contraste entre a felicidade rara de Nana e a doença que interrompe o casamento, ponto central do trecho.",
+"Ideias principais redundantes e vazias ('A infância é um tempo de memórias e histórias'), sem fundamento no texto.",
+"A intenção do autor ('provoca reflexão sobre a infância e a memória') é genérica e não explora a tragédia pessoal de Nana nem o estigma que a cerca.",
+"Não oferece contexto externo (Afeganistão, crenças sobre jinns, referências culturais como hena, shabnai e dohol), deixando 'Nenhum' em contextoExterno e 'Nenhuma' em observações, o que reduz a utilidade."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação é genérica e superficial. Confunde o foco do trecho: a história é de Nana (casamento quase realizado, epilepsia atribuída a um jinn), não uma 'infância de Nana e Mariam'. Omite Jalil, a clareira, a 'toca de ratos', a felicidade fugaz de Nana e o elemento cultural do jinn. Há erro factual: Nana tinha 15 anos, não era criança, e o casamento foi interrompido pelas crises. O texto é claro, mas pouco útil.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente as personagens Nana e Mariam e o casamento não realizado.",
+"Menciona que Nana sofreu de uma doença.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Tema e intenção do autor vagos e genéricos ('memória e infância'), sem fundamento no texto.",
+"Enquadra o trecho como infância de Nana e Mariam, quando se trata de Nana aos 15 anos e da memória que Mariam constrói a partir do relato da mãe.",
+"Ignora o jinn, as crises convulsivas e a leitura cultural/folclórica da doença.",
+"Omite Jalil, a clareira, a metáfora da 'toca de ratos' e o tom de ressentimento de Nana.",
+"Ideias principais repetitivas (itens 1, 3 e 4 dizem praticamente o mesmo).",
+"Não explica a felicidade efêmera de Nana nem o contraste com seu destino.",
+"Campo contextoExterno 'Nenhum' desperdiça a chance de contextualizar o cenário afegão (Herat/Shindand, hena, shabnai, dohol).",
+"Pouco útil para ampliar a compreensão do leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta o núcleo (casamento frustrado de Nana, conhecido por Mariam) e não inventa fatos graves, mas é genérica e vaga. Reduz o episódio a 'infância', embora Nana tivesse 15 anos, e descreve as crises como 'uma doença', sem mencionar o jinn nem a convulsão. Ignora a felicidade de Nana, a amargura com Jalil, a cena imaginada por Mariam e os elementos culturais. Tema e intenção do autor são superficiais e repetitivos.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que Nana quase se casou e que o casamento não se realizou.",
+"Linguagem simples e fácil de ler.",
+"Não propaga o ruído do OCR nem inventa personagens ou eventos."
+],
+"pontos_fracos": [
+"Tema e intenção do autor genéricos ('memória e infância'), sem fundamentação no trecho.",
+"Enquadra a história como infância de Nana e Mariam, quando o episódio ocorre aos 15 anos de Nana e é narrado por Mariam.",
+"Chama as crises de 'doença' sem mencionar o jinn nem os sintomas, que são centrais no trecho.",
+"Omite a felicidade genuína de Nana, a fala amarga sobre Jalil e a 'toca de ratos', e a cena imaginada por Mariam.",
+"Ideias principais redundantes ('memória' e 'infância' repetidas) e pouco informativas.",
+"Não oferece contexto cultural (jinn, shabnai, dohol, hena, Shindand) nem relação com a obra.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) que repetem o OCR ou nada acrescentam."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação é genérica e omite os elementos centrais do trecho: a clareira e a fala sarcástica de Nana sobre a 'toca de ratos', o quase-casamento aos 15 anos, a felicidade genuína e efêmera de Nana, as crises epilépticas atribuídas a um jinn e o contexto afegão. O resumo erra ao falar em 'infância de Nana e Mariam'. A linguagem é clara, mas as ideias são vagas e repetitivas, sem valor real para a compreensão.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Menciona corretamente o casamento não realizado de Nana e que ela sofreu de uma doença.",
+"Estrutura JSON preenchida de forma consistente, sem inventar fatos externos graves.",
+"Preserva o texto original do OCR sem alterações."
+],
+"pontos_fracos": [
+"Resumo impreciso: o trecho não trata da infância de Nana e Mariam, mas da vida adulta de Nana e de suas memórias de juventude contadas à filha.",
+"Tema e intenção do autor genéricos ('memória e infância'), sem relação com os temas reais: frustração, sofrimento, felicidade perdida, relação mãe-filha e superstição.",
+"Ideias principais redundantes (itens 1 e 4 repetem a mesma ideia) e superficiais.",
+"Ignora elementos relevantes: a cena de Jalil e da clareira, o jinn, as crises de Nana, as tradições do casamento afegão (hena, shabnai, dohol).",
+"Não esclarece o termo 'jinn' nem oferece contexto cultural, deixando o campo contextoExterno como 'Nenhum'.",
+"Descreve a epilepsia apenas como 'uma doença', sem relacionar com a crença no jinn.",
+"Baixa utilidade: pouco amplia a compreensão do leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta a cena geral (manifestação em Cabul, vizinhos nas ruas, Mariam observando), mas comete um erro factual: atribui a Fariba a ação de segurar Tariq, quando quem segura o menino é a outra mulher, e Fariba segura a barriga de grávida. Também ignora os fragmentos legíveis do final do trecho (dez mil pessoas nas ruas, 'comunista', o resmungo de Rashid), afirma que Rashid 'não é mencionado fazendo algo' e entrega um tema e uma intenção genéricos. A linguagem é clara, mas a utilidade é baixa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva, com campos do JSON bem organizados.",
+"Identifica corretamente a cena central: grande manifestação em Cabul e ruas cheias de gente.",
+"Nota que Mariam observa a cena e não se junta aos vizinhos.",
+"Não foi contaminada pelo ruído inicial do OCR ('CN eeO Y. 17018')."
+],
+"pontos_fracos": [
+"Atribui a Fariba e à outra mulher o ato de segurar Tariq pela mão, mas o texto diz que apenas a outra mulher segura o menino, enquanto Fariba segura a barriga de grávida.",
+"Ignora o detalhe da gravidez de Fariba e a descrição da mulher recém-chegada (cabelo arroxeado, mais velha), reduzindo a cena a um resumo vago.",
+"Afirma que Rashid 'não é mencionado fazendo algo específico', embora o final do trecho, mesmo com ruído, indique uma reação dele (pés em cima da mesa, resmungo).",
+"Desconsidera os fragmentos legíveis ('cerca de dez mil pessoas', 'comunista', o espanto do narrador), que indicam o conteúdo político do evento.",
+"Tema e intenção do autor são tautológicos ('a manifestação em Cabul e a vida cotidiana'), sem explorar o contraste entre a agitação coletiva e o distanciamento de Mariam e Rashid.",
+"Não oferece contexto histórico (Cabul, Afeganistão, tensão política do período), tradução nem referências, deixando 'Nenhum' em contextoExterno.",
+"Não sinaliza ao leitor que parte do trecho está ilegível pelo OCR, o que pode levar a uma compreensão incompleta."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação é superficial e tem erro factual: afirma que Fariba e a outra mulher seguram Tariq pela mão, mas apenas a outra mulher o segura, e Fariba tem as mãos na barriga de grávida. Ignora a gestação de Fariba, a repercussão da manifestação (rádio, comentários, referência ao comunismo no trecho final) e a reação de Rashid. A linguagem é clara, mas tema e intenção são genéricos. Parte da fragmentação vem do OCR.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente o cenário (manifestação em Cabul) e os personagens principais.",
+"Registra que Mariam e Rashid não se juntam aos vizinhos.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Erro factual: atribui a Fariba e à outra mulher o gesto de segurar Tariq pela mão, quando só a outra mulher o faz.",
+"Omite a gravidez de Fariba e a mudança recente da outra mulher para Deh Mazang.",
+"Tema e intenção do autor vagos ('vida cotidiana'), sem explorar a tensão entre a manifestação e a rotina doméstica.",
+"Ignora o rádio de pilha, o número de manifestantes e os indícios do contexto político (menção a 'comunista' no trecho final).",
+"Ideias principais redundantes e pouco informativas (a quarta ideia afirma que Rashid 'não é mencionado fazendo algo específico').",
+"Contexto externo 'Nenhum' desperdiça a chance de situar o evento no Afeganistão (Cabul, Deh Mazang, contexto político da época).",
+"Não aproveita o trecho final legível apesar do ruído de OCR, nem sinaliza a incompletude do texto nas observações."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A LLM acerta ao identificar a manifestação em Cabul, Mariam como observadora e Tariq, e evita propagar o ruído do OCR. Porém comete erro factual: afirma que Fariba e a outra mulher seguram Tariq pela mão, quando só a outra mulher o faz. Ignora a gravidez de Fariba, o rádio de pilha, a menção ao 'comunista' e a fala de Rashid no trecho final, apesar de parcialmente legível. Tema e intenção são genéricos e redundantes.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a grande manifestação em Cabul e Mariam observando pela janela.",
+"Registra que Mariam e Rashid não se juntam aos vizinhos.",
+"Linguagem clara e simples, sem propagar o ruído do OCR no início do texto.",
+"Não inventa personagens ou eventos externos ao trecho."
+],
+"pontos_fracos": [
+"Erro factual: atribui a Fariba e à outra mulher o ato de segurar Tariq pela mão; apenas a outra mulher o faz.",
+"Omite elementos relevantes legíveis: gravidez de Fariba, radinho de pilha, cerca de dez mil pessoas nas ruas, menção a 'comunista' e a reação de Rashid.",
+"Ideia principal sobre Rashid ('não é mencionado fazendo algo específico') é inconsistente, pois o trecho final indica uma reação dele, ainda que o OCR esteja corrompido.",
+"Tema e intenção do autor são tautológicos ('descrever a manifestação e a vida cotidiana') e não oferecem interpretação.",
+"Não traz contexto histórico (Cabul, Deh Mazang, clima político) nem sinaliza que o trecho final está ilegível.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação resume a cena de forma superficial e comete um erro factual: afirma que Fariba e a outra mulher seguram Tariq pela mão, quando só a outra mulher o faz (Fariba segura a barriga de grávida). Omite a gravidez de Fariba, o rádio de pilha, a informação de que cerca de dez mil pessoas saíram às ruas e o fragmento político (comunista), parcialmente corrompido pelo OCR. Tema e intenção são genéricos. A linguagem é clara, mas a utilidade é baixa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente a manifestação em Cabul como eixo da cena.",
+"Nota que Mariam e Rashid não se juntam aos vizinhos.",
+"Não inventa informações externas e preserva o texto do OCR.",
+"Estrutura JSON consistente."
+],
+"pontos_fracos": [
+"Erro factual: atribui a Fariba o gesto de segurar Tariq pela mão, quando apenas a outra mulher o faz.",
+"Omite a gravidez de Fariba, detalhe relevante da cena.",
+"Ignora o rádio de pilha e a notícia de que cerca de dez mil pessoas foram às ruas, elementos que ligam a cena ao evento político.",
+"Não aborda o trecho final sobre o 'comunista', o 'grunhido' de Rashid e a reação dele, mesmo com ruído do OCR, deixando de captar a tensão da cena.",
+"Tema e intenção do autor genéricos e tautológicos ('descrever a vida cotidiana e a manifestação').",
+"Ideias principais redundantes e pouco informativas, como a que diz que Rashid 'não é mencionado fazendo algo específico', o que é inexato, pois ele ouve o rádio e reage.",
+"Sem contexto externo: não explica que a manifestação remete ao contexto político do Afeganistão (Cabul, anos 1970), nem situa os personagens, deixando contextoExterno como 'Nenhum'.",
+"Baixa utilidade para ampliar a compreensão do leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação é fiel e coerente: o trecho trata da felicidade e de sua ligação com as atividades virtuosas, e a vida humana é marcada por vicissitudes. Porém é superficial. Não aborda o problema central (só se pode chamar alguém de feliz após a vida toda?), a permanência da felicidade, a metáfora do camaleão, a roda da fortuna, a durabilidade das atividades virtuosas nem a imagem do homem 'tetragonal'. Chama o autor de 'narrador' e não identifica o texto como tratado filosófico, o que reduz precisão e utilidade.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente o tema central: a felicidade e sua relação com as atividades virtuosas.",
+"Reconhece que a vida humana é marcada por vicissitudes, ideia presente no texto.",
+"Linguagem clara, objetiva e sem contradições internas.",
+"Não inventa informações nem atribui ao texto significados sem fundamento.",
+"Não se deixou contaminar pelo ruído do OCR nem reproduziu trechos corrompidos na interpretação."
+],
+"pontos_fracos": [
+"Chama o autor de 'narrador', embora o texto seja um tratado filosófico argumentativo, o que revela falta de reconhecimento do gênero.",
+"Não menciona o paradoxo central: só se pode declarar um homem feliz depois de sua vida inteira, mas a felicidade é algo permanente e a fortuna é mutável.",
+"Ignora a conclusão do argumento: as atividades virtuosas são as mais duradouras, e por isso o homem feliz as mantém por toda a vida e suporta os reveses com nobreza.",
+"Omite as imagens centrais do texto (o camaleão, a roda da fortuna e o homem 'verdadeiramente bom' e 'irrepreensivelmente tetragonal').",
+"Não explica o papel da sorte: pequenos incidentes pouco pesam, mas reveses grandes e frequentes podem aniquilar a felicidade.",
+"Tema e intenção do autor são praticamente idênticos e genéricos ('a natureza da felicidade e sua relação com as ações humanas').",
+"Não oferece contexto externo (filosofia grega, Aristóteles, ética eudemonista, conceito de eudaimonia), deixando 'Nenhum' em contextoExterno, o que limita a compreensão do leitor.",
+"A ideia 'a nobreza e a virtude são fundamentais para a felicidade' simplifica o argumento e confunde a nobreza com a forma de suportar as adversidades."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação é fiel em linhas gerais (felicidade ligada às atividades virtuosas, vicissitudes da vida), mas muito superficial. Falha em identificar o núcleo do trecho: o paradoxo de só declarar alguém feliz após a morte, a permanência da felicidade, a metáfora do camaleão e o papel da fortuna. Chama de 'narrador' um texto filosófico (Ética a Nicômaco, de Aristóteles) e não contextualiza a obra. A linguagem é clara, mas o resultado ajuda pouco o leitor. O OCR ruidoso explica apenas parte das omissões.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva.",
+"Identifica corretamente o tema central (felicidade) e sua ligação com as atividades virtuosas.",
+"Menciona as vicissitudes da vida como elemento do trecho.",
+"Resumo, tema e ideias são coerentes entre si e não contradizem o texto.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Ignora o paradoxo central: só declarar feliz quem já terminou a vida versus a permanência da felicidade.",
+"Omite a metáfora do camaleão e a discussão sobre os favores da fortuna e a influência do acaso.",
+"Não menciona a durabilidade das atividades virtuosas nem o argumento de que o homem virtuoso suporta as adversidades com nobreza.",
+"Chama o autor de 'narrador', o que é inadequado para um tratado filosófico e indica falta de reconhecimento do gênero.",
+"Intenção do autor apenas repete o tema, sem acrescentar análise.",
+"Ideias principais genéricas, com a terceira ('nobreza e virtude são fundamentais para a felicidade') pouco fundamentada no trecho.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar a obra (Aristóteles, Ética a Nicômaco, eudaimonia, referência a Sólon).",
+"Não sinaliza as lacunas do OCR nas observações, e o resumo é curto demais para um texto denso."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação é fiel e coerente: o trecho de fato trata da felicidade, das atividades virtuosas e das vicissitudes da vida. Não inventa informações. Porém é superficial e redundante (tema e intenção idênticos). Omite o núcleo argumentativo: o paradoxo de só declarar alguém feliz após a morte, a permanência da felicidade, a imagem do camaleão, o papel da fortuna e a relevância dos bens externos. Não identifica a obra (Ética a Nicômaco, Aristóteles), perdendo contexto filosófico.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente o tema central: felicidade e sua ligação com as atividades virtuosas.",
+"Registra a ideia das vicissitudes da vida como elemento do argumento.",
+"Linguagem clara e objetiva, sem propagar o ruído do OCR nem inventar conteúdo.",
+"Não atribui significados sem fundamento no texto."
+],
+"pontos_fracos": [
+"Omite o paradoxo central do trecho: só se poderia chamar um homem de feliz depois de sua vida inteira, mas a felicidade é algo permanente.",
+"Não menciona a metáfora do camaleão, a roda da fortuna nem a distinção entre fortuna e virtude como fundamento da felicidade.",
+"Ignora a ideia de que as atividades mais elevadas, como a contemplação e o conhecimento, são as mais duradouras e por isso sustentam a felicidade.",
+"Tema e intenção do autor são idênticos e tautológicos, sem interpretar o argumento.",
+"A ideia 'nobreza e virtude são fundamentais para a felicidade' é vaga e pouco ancorada no texto.",
+"Não oferece contexto filosófico (Aristóteles, Ética a Nicômaco, eudaimonia), nem sinaliza trechos ilegíveis.",
+"Chama o autor de 'narrador', termo inadequado para um texto filosófico argumentativo.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 3
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho, claramente da Ética a Nicômaco de Aristóteles, discute o paradoxo de só declarar alguém feliz após a morte, a permanência da felicidade, o papel da fortuna e a durabilidade das atividades virtuosas. A interpretação captura a relação entre felicidade e virtude, sem inventar fatos, mas é genérica e omite o paradoxo central, a metáfora do camaleão, o papel da fortuna e a autoria. Chama o autor de 'narrador'. Tema e intenção são redundantes.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva.",
+"Identifica corretamente a relação central entre felicidade e atividades virtuosas.",
+"Menciona as vicissitudes da vida como elemento relevante.",
+"Não inventa informações externas e é coerente com o trecho.",
+"Estrutura JSON consistente e texto do OCR preservado."
+],
+"pontos_fracos": [
+"Omite o paradoxo central do trecho: declarar alguém feliz apenas ao final da vida, e a tensão entre felicidade como algo permanente e a instabilidade da fortuna.",
+"Ignora a metáfora do camaleão e a discussão sobre o peso dos acasos grandes e pequenos na felicidade.",
+"Não menciona a tese de que as atividades virtuosas são as mais duradouras e por isso sustentam a felicidade.",
+"Trata o texto como fala de um 'narrador', quando se trata de um tratado filosófico com um autor argumentando.",
+"Tema e intenção do autor são praticamente idênticos e genéricos, sem acrescentar compreensão.",
+"Ideia sobre 'nobreza e virtude' é vaga e sem relação clara com o argumento sobre suportar as vicissitudes com nobreza.",
+"Não identifica a obra e o autor (Ética a Nicômaco, de Aristóteles) nem o conceito de eudaimonia, deixando contextoExterno como 'Nenhum'.",
+"O resumo é curto demais para um texto argumentativo denso, com baixa utilidade ao leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta a tese central (a virtude é um meio-termo entre excesso e falta, e os vícios consistem em excesso ou falta), mas é superficial e se contradiz ao afirmar que 'a virtude é um extremo em relação aos vícios', sem explicar que o texto fala de extremo apenas quanto à excelência e ao bem. Omite a parte final, em que certas ações (adultério, roubo, assassinato) não admitem meio-termo, e o papel da sabedoria prática. Chama o autor de 'narrador' e não oferece contexto filosófico.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a tese central: a virtude como meio-termo entre excesso e falta.",
+"Reconhece que os vícios se caracterizam por excesso ou falta.",
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Não reproduz o ruído do OCR no resumo, tema ou ideias principais."
+],
+"pontos_fracos": [
+"A ideia 'a virtude é um extremo em relação aos vícios' foi apresentada sem qualificação e parece contradizer o meio-termo, sem explicar que o texto fala de extremo quanto à excelência e ao bem.",
+"Ignora a parte final do trecho: há ações e paixões (despeito, despudor, inveja, adultério, roubo, assassinato) que não admitem meio-termo, pois a maldade está implícita nos próprios nomes.",
+"Não menciona a definição de virtude como disposição de caráter ligada à escolha, determinada por um princípio racional próprio do homem dotado de sabedoria prática.",
+"Deixa de lado o argumento de que errar é fácil e acertar é difícil (a imagem do alvo), central para justificar a mediania.",
+"Chama o autor de 'narrador', embora o texto seja um tratado filosófico argumentativo, sem reconhecer o gênero.",
+"Tema ('A virtude e a crítica a vícios') e intenção do autor são genéricos, e 'crítica a vícios' sobrepõe-se ao propósito do texto, que é definir a virtude.",
+"Não oferece contexto externo (ética aristotélica, doutrina do meio-termo, referência aos pitagóricos), deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta a ideia central (virtude como meio-termo entre excesso e falta), mas é superficial. Omite que há ações e paixões sem meio-termo (adultério, roubo, assassinato, inveja), a definição de virtude como disposição de caráter guiada pela razão e pela sabedoria prática, e a ideia de que a virtude é meio-termo na essência, mas extremo quanto ao bem. A terceira ideia ('extremo em relação aos vícios') é imprecisa. Chama de 'narrador' um tratado filosófico (Aristóteles, Ética a Nicômaco).",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva.",
+"Identifica corretamente o conceito central de virtude como meio-termo entre excesso e falta.",
+"Resumo e ideias principais são coerentes entre si.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Omite a parte final do trecho: certas ações e paixões (adultério, roubo, assassinato, inveja, despudor) não admitem meio-termo, pois a maldade está implícita nelas.",
+"Não menciona a definição da virtude como disposição de caráter, determinada pela razão e pelo homem de sabedoria prática.",
+"A terceira ideia principal ('a virtude é um extremo em relação aos vícios') é imprecisa: o texto diz que a virtude é mediania em essência, mas um extremo quanto ao bem e ao mais justo.",
+"Ignora o argumento de que errar é fácil e acertar é difícil (analogia do alvo).",
+"Chama o autor de 'narrador', inadequado para um tratado filosófico.",
+"Intenção do autor genérica ('provoca reflexão'), sem fundamentação no texto.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar a obra (Aristóteles, Ética a Nicômaco, doutrina do meio-termo, referência aos pitagóricos).",
+"Não sinaliza nas observações a fragmentação do OCR nem a incompletude do trecho."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A LLM capta o núcleo da doutrina do meio-termo (virtude entre excesso e falta, vício por excesso ou falta), sem inventar conteúdo. Porém, a ideia 'a virtude é um extremo em relação aos vícios' distorce o texto, que diz que a virtude é mediania segundo a essência, mas extremo quanto ao melhor. Omite a exceção central: ações como adultério, roubo e assassinato não admitem meio-termo. Tema e intenção são genéricos e não identificam a obra (Ética a Nicômaco, Aristóteles).",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a tese central: a virtude é um meio-termo entre o excesso e a falta.",
+"Registra que os vícios se caracterizam por excesso ou falta.",
+"Linguagem clara e objetiva, sem propagar o ruído do OCR.",
+"Não inventa informações externas ao trecho."
+],
+"pontos_fracos": [
+"A ideia 'a virtude é um extremo em relação aos vícios' é imprecisa e descontextualizada: o texto diz que a virtude é mediania quanto à essência, mas extremo quanto ao que é melhor.",
+"Omite a parte final do argumento: há ações e paixões (despeito, despudor, inveja, adultério, roubo, assassinato) cuja maldade é inerente e que não admitem meio-termo.",
+"Ignora a definição da virtude como disposição de caráter ligada à escolha e determinada pela razão do homem dotado de sabedoria prática.",
+"Não menciona a comparação de que errar é fácil (muitas maneiras) e acertar é difícil (uma só), nem a referência aos pitagóricos.",
+"Tema e intenção do autor são vagos e quase tautológicos ('virtude e vícios').",
+"Chama o autor de 'narrador' e não oferece contexto filosófico (Aristóteles, Ética a Nicômaco, doutrina do meio-termo).",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é da Ética a Nicômaco, de Aristóteles, sobre a virtude como mediania. A interpretação acerta ao identificar o meio-termo entre excesso e falta, mas é superficial e omite a segunda tese central: certas ações e paixões (adultério, roubo, assassinato, inveja) são más em si e não admitem meio-termo. A ideia 'a virtude é um extremo em relação aos vícios' aparece sem explicação, omitindo que é extremo apenas quanto ao melhor e ao bem. Chama o autor de 'narrador' e não dá contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva.",
+"Identifica corretamente a tese central: a virtude como meio-termo entre excesso e falta.",
+"Associa corretamente os vícios ao excesso ou à falta.",
+"Não inventa fatos externos e preserva o texto do OCR."
+],
+"pontos_fracos": [
+"Omite a segunda parte do argumento: ações como adultério, roubo, assassinato, despeito, despudor e inveja não admitem meio-termo, pois a maldade está nelas mesmas.",
+"Ignora a definição de virtude como disposição de caráter ligada à escolha, determinada por um princípio racional próprio do homem dotado de sabedoria prática.",
+"Ignora a ideia de que errar é fácil e acertar é difícil, ilustrada pela imagem do alvo.",
+"A ideia 'a virtude é um extremo em relação aos vícios' é apresentada sem explicação, o que contradiz a ideia de mediania e confunde o leitor, pois no texto o extremo vale apenas quanto à excelência e ao bem.",
+"Chama o autor de 'narrador' e não identifica a obra e o autor (Ética a Nicômaco, de Aristóteles), deixando contextoExterno como 'Nenhum'.",
+"Tema e intenção do autor são genéricos e pouco informativos.",
+"Baixa utilidade: o resumo é curto demais para um texto filosófico denso e pouco amplia a compreensão do leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação acerta o desfecho (Chapeuzinho e a avó salvas, lobo morto), mas erra ao falar em 'narradora' encontrando a avó e 'posteriormente o lobo', pois quem encontra o lobo é o caçador, personagem que ela nunca menciona. Omite o diálogo central ('que orelhas grandes'), o disfarce do lobo, as pedras na barriga e a estranheza inicial de Chapeuzinho. O tema 'ironia e contraste' não tem fundamento no texto. A linguagem é clara, mas o conteúdo é raso e impreciso.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Resume corretamente o desfecho: Chapeuzinho e a avó são salvas e o lobo morre.",
+"Registra que o lobo come Chapeuzinho Vermelho, evento central da narrativa.",
+"Não foi contaminada pelo trecho corrompido do OCR no meio do texto."
+],
+"pontos_fracos": [
+"Afirma que 'a narradora encontra a avó' e 'posteriormente o lobo', mas o texto trata de Chapeuzinho encontrando o lobo disfarçado e, depois, do caçador encontrando o lobo, o que embaralha a sequência.",
+"Não menciona o caçador, que descobre o lobo, abre sua barriga com uma tesoura e salva as duas, personagem decisivo na resolução.",
+"Ignora o diálogo dos atributos ('que orelhas grandes', olhos, mãos, boca), núcleo do trecho e momento em que o lobo revela a ameaça.",
+"Não menciona a estratégia final (encher a barriga do lobo com pedras), que explica a morte dele.",
+"O tema 'ironia e contraste' e a intenção do autor ('provoca ironia') não têm sustentação no texto e soam arbitrários, sem explorar temas típicos do conto, como o engano, a desobediência e o perigo da ingenuidade.",
+"A ideia 'a avó está em um estado estranho' confunde a estranheza com o disfarce do lobo, sem explicar que a 'avó' é o próprio lobo.",
+"Não identifica a obra (Chapeuzinho Vermelho, conto de fadas dos irmãos Grimm/Perrault) nem oferece contexto, deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O resumo capta a sequência geral (lobo engole Chapeuzinho, todos são salvos, lobo morre), mas é superficial e impreciso. Chama de 'narradora' quem narra em terceira pessoa, não cita o caçador, que resgata as duas, nem o ardil das pedras na barriga do lobo. Tema e intenção ('ironia') são pouco fundamentados: o trecho é uma versão dos Irmãos Grimm, com diálogo clássico e punição do lobo. O ruído do OCR explica só parte das omissões.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e objetiva.",
+"Resume corretamente o arco básico: o lobo engole Chapeuzinho, as duas são salvas e o lobo morre.",
+"Ideias principais coerentes com os eventos do trecho.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Chama de 'narradora' o narrador em terceira pessoa, o que gera confusão sobre quem é a protagonista.",
+"Omite o caçador, personagem decisivo que impede o tiro e abre a barriga do lobo.",
+"Ignora o diálogo das 'orelhas, olhos, mãos e boca grandes', núcleo reconhecível da cena.",
+"Não menciona as pedras na barriga do lobo, que causam sua morte.",
+"Tema e intenção do autor ('ironia') são vagos e pouco fundamentados; não exploram o caráter de fábula, a advertência sobre perigo e desobediência ou a punição do vilão.",
+"Primeira ideia principal ('a avó está em um estado estranho') é imprecisa: o estranhamento é da menina, e quem está na cama é o lobo disfarçado.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar o conto (tradição oral europeia, Perrault, Irmãos Grimm).",
+"Não aproveita o trecho para explicar o desfecho moral nem sinaliza nas observações a falha de OCR no meio do texto."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A LLM acerta o desfecho (Chapeuzinho e a avó salvas, lobo morto) e não inventa fatos graves. Porém comete erros: chama Chapeuzinho de 'narradora', não menciona o caçador, que é quem salva as personagens, e não identifica o conto (Chapeuzinho Vermelho, irmãos Grimm). O tema 'ironia' é infundado, pois o texto não apresenta ironia, e a intenção do autor é inconsistente. Omite o diálogo clássico, a tesoura e as pedras.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente o desfecho: avó e Chapeuzinho salvas e lobo morto.",
+"Registra que o lobo engole Chapeuzinho Vermelho.",
+"Linguagem clara e objetiva, sem propagar o ruído do OCR."
+],
+"pontos_fracos": [
+"Chama a personagem de 'narradora', quando o texto é narrado em terceira pessoa.",
+"Omite o caçador, figura central do resgate, e a tesoura e as pedras usadas para derrotar o lobo.",
+"Tema 'ironia e contraste' e intenção do autor são infundados: o texto não sugere ironia, e a estrutura é de conto de advertência.",
+"Ignora o diálogo característico ('que orelhas grandes...') e o engano do lobo disfarçado de avó.",
+"Resumo confuso: diz que a narradora encontra o lobo depois, mas quem encontra o lobo é o caçador.",
+"Não identifica o conto (Chapeuzinho Vermelho, irmãos Grimm) nem oferece contexto literário ou moral.",
+"Ideias principais não abordam a sequência completa dos eventos.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 3,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é a versão dos Irmãos Grimm de Chapeuzinho Vermelho. A interpretação acerta o desfecho (resgate e morte do lobo), mas confunde o enredo: diz que 'a narradora encontra a avó' e 'o lobo que havia comido Chapeuzinho', quando é a própria Chapeuzinho quem chega à casa e é devorada. Omite o caçador, o diálogo-chave e o método da morte do lobo. Tema e intenção ('ironia') são sem fundamento no texto. Não identifica o conto nem seu contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Acerta o desfecho geral: Chapeuzinho e a avó são salvas e o lobo morre.",
+"Linguagem simples e compreensível.",
+"Identifica que o lobo devora Chapeuzinho Vermelho.",
+"Não inventa fatos externos e preserva o texto do OCR."
+],
+"pontos_fracos": [
+"Resumo confuso e impreciso: trata Chapeuzinho como 'narradora' que encontra a avó em estado estranho e depois o lobo, distorcendo a sequência dos fatos.",
+"Omite o caçador, personagem central na resolução, que abre a barriga do lobo com uma tesoura.",
+"Ignora o diálogo das 'orelhas, olhos, mãos e boca grandes', cena mais emblemática do conto.",
+"Não menciona o final em que as pedras enchem a barriga do lobo e causam sua morte.",
+"Tema e intenção do autor ('ironia e contraste') não têm base no texto; ignoram temas como astúcia, perigo, ingenuidade, engano e justiça.",
+"Ideias principais superficiais e imprecisas, como 'a avó está em um estado estranho'.",
+"Não identifica o conto (Chapeuzinho Vermelho, dos Irmãos Grimm) nem seu caráter de fábula moral, deixando contextoExterno como 'Nenhum'.",
+"Baixa utilidade: o leitor sairia com uma compreensão equivocada da narrativa."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação acerta a condenação do camponesinho, mas afirma que ele 'é salvo pelo pastor', o que o trecho não diz: este termina com o pastor perguntando o que se passa. Omite a causa do conflito (as vacas mortas e os couros sem valor), o plano do prefeito, o padre e a troca de favores. O tema 'ironia da justiça' e a conclusão sobre 'justiça injusta' não têm sustentação, e a falha 'deseja prefeito' vem do OCR. Linguagem clara, mas rasa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Identifica corretamente que o camponesinho é condenado à morte por ter 'passado a perna' nos outros camponeses.",
+"Menciona o pastor como personagem relevante para o desfecho da cena.",
+"Não reproduz o ruído do início do OCR no resumo, no tema nem nas ideias principais."
+],
+"pontos_fracos": [
+"Afirma que o camponesinho 'é salvo pelo pastor', desfecho que o texto não apresenta, pois o trecho termina antes de qualquer salvamento.",
+"Repete a falha 'deseja prefeito' sem sinalizar que o trecho está corrompido, em vez de tratá-lo como incerto.",
+"Não explica por que os camponeses se vingam: eles mataram suas vacas, não conseguiram vender os couros e foram enganados pelo prefeito, que mandou a criada primeiro.",
+"Ignora a esperteza do camponesinho (a riqueza atribuída a ouro que chove, a história da venda do couro) e o episódio com o padre ('Eu o libertei do armário, liberte-me do barril').",
+"Não menciona o barril cheio de furos nem a armadilha armada pelo camponesinho ao fingir recusar o pedido do pastor.",
+"A ideia de que 'a justiça pode ser injusta' e a 'ajuda inesperada' são conclusões sem apoio no trecho, que mostra o engano e a esperteza do protagonista, não uma crítica à justiça.",
+"Não oferece contexto externo (conto popular dos irmãos Grimm, gênero do conto de esperteza), deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação omite quase toda a trama: a venda do couro da vaca, a enriquecimento do camponesinho, o massacre das vacas pelos vizinhos, o fracasso no mercador, a vingança e a condenação ao barril. Afirma que ele 'é salvo pelo pastor', mas o trecho termina antes do resgate. Também sugere que a justiça é injusta, sem fundamento. A linguagem é clara, mas o resumo é incompleto, impreciso e pouco útil. Ruídos do OCR explicam só parte das lacunas.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente a condenação à morte do camponesinho por ter 'passado a perna' nos vizinhos.",
+"Reconhece a presença do pastor como personagem relevante no desfecho do trecho.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Afirma que o camponesinho é salvo pelo pastor, o que não ocorre no trecho: o texto termina com o pastor perguntando o que se passa.",
+"Omite a origem da riqueza (venda do couro por trezentas moedas), o enredo central do conto.",
+"Ignora o episódio em que os camponeses matam as vacas e fracassam ao vender os couros, o que desencadeia a vingança.",
+"Não menciona o barril furado, o padre, o episódio do armário com a esposa do moleiro nem o ardil de gritar para enganar o pastor.",
+"Tema ('ironia da justiça') e intenção do autor ('justiça pode ser injusta') pouco fundamentados e ignoram a astúcia do protagonista e a cobiça dos vizinhos.",
+"Terceira ideia principal é genérica e moralizante, sem apoio direto no texto.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar o conto (contos populares alemães, Irmãos Grimm, 'O pequeno camponês').",
+"Não sinaliza nas observações a incompletude e os ruídos do OCR no início e no meio do trecho."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 3,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A LLM acerta a condenação do camponesinho por ter 'passado a perna' nos outros, mas o resumo afirma que ele 'é salvo pelo pastor', desfecho que o trecho não traz: termina com a pergunta do pastor. Omite o núcleo da história: as trezentas moedas, o couro da vaca, o engano dos camponeses, o barril furado e o truque com o padre. Tema e intenção ('ironia da justiça') são genéricos e sem fundamento. Resumo gramaticalmente truncado ('deseja prefeito').",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a condenação do camponesinho pelos demais camponeses por tê-los enganado.",
+"Não propaga o ruído do OCR do início do trecho nem inventa personagens.",
+"Linguagem simples e legível."
+],
+"pontos_fracos": [
+"Afirma que o camponesinho é salvo pelo pastor, o que o trecho não diz: ele apenas chega e pergunta o que se passa.",
+"Omite o centro do enredo: venda do couro por trezentas moedas, mentira que leva os camponeses a matarem as vacas e a fraude descoberta.",
+"Ignora a condenação ao barril furado, o padre e o plano do camponesinho com o pastor, que explicam a cena final.",
+"Tema 'ironia da justiça e ajuda inesperada' e intenção do autor são infundados e genéricos; o trecho gira em torno de esperteza e engano.",
+"Frase do resumo truncada ('desejava prefeito'), reproduzindo a falha do OCR sem sinalizar a lacuna.",
+"Não identifica o conto (O Camponesinho, irmãos Grimm) nem oferece contexto literário.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 3,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é do conto 'O camponesinho' (Irmãos Grimm). A interpretação acerta que o camponesinho é condenado por ter 'passado a perna' nos vizinhos, mas afirma que ele 'é salvo pelo pastor', o que o texto não mostra: ele apenas aparece e pergunta o que se passa. Omite a venda do couro, o enriquecimento, a mentira que leva os camponeses a matarem as vacas e o ardil do camponesinho. Tema e intenção ('ironia da justiça', 'ajuda inesperada') são pouco fundamentados. Sem contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente a condenação do camponesinho pelos outros camponeses.",
+"Menciona o pastor como personagem relevante da cena final.",
+"Não inventa fatos externos e preserva o texto do OCR."
+],
+"pontos_fracos": [
+"Afirma que o pastor salva o camponesinho, desfecho que não aparece no trecho, que termina com o pastor perguntando o que se passa.",
+"Omite o eixo da história: a venda do couro por trezentas moedas, o enriquecimento do camponesinho e a reação de inveja dos vizinhos.",
+"Ignora que os camponeses matam suas vacas por acreditarem na história e são enganados pelo mercador, o que motiva a vingança.",
+"Não explica a manobra do camponesinho diante do padre e a encenação ('Não o farei') que prepara a chegada do pastor.",
+"Tema e intenção ('ironia da justiça', 'ajuda inesperada') são vagos e pouco sustentados; ignoram temas como esperteza, ganância, inveja, credulidade e engano.",
+"Ideias principais genéricas e a terceira ('a justiça pode ser injusta') é conclusão sem base no texto.",
+"Não identifica o conto (Irmãos Grimm) nem seu caráter de narrativa popular, deixando contextoExterno como 'Nenhum'.",
+"Baixa utilidade: o leitor sairia com uma visão incompleta e parcialmente errada da narrativa."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação acerta a sequência geral (maçã envenenada, morte, príncipe pedindo o corpo, recusa dos anões), mas afirma que Branca de Neve 'é enterrada', quando o texto diz que os anões decidem não enterrá-la e constroem um caixão de vidro. Também omite a rainha, o espelho, o luto dos anões e dos pássaros e a descrição 'branca como a neve, vermelha como o sangue'. A 'ironia' do tema e da intenção do autor não tem sustentação. Linguagem clara, mas rasa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Registra corretamente que Branca de Neve morde a maçã envenenada e cai morta.",
+"Identifica a chegada do príncipe e o pedido para levá-la, com a recusa inicial dos anões.",
+"Não reproduz o trecho corrompido do OCR no meio do texto."
+],
+"pontos_fracos": [
+"Afirma que ela 'é velada e enterrada', mas o texto diz que os anões desistem de enterrá-la porque as bochechas continuavam rosadas, e constroem um caixão de vidro.",
+"Omite a rainha má e o espelho, que revelam a motivação do crime ('Desta vez, nada a salvará') e a satisfação da rainha ao ouvir que é a mais bela.",
+"Ignora o caixão de vidro com letras douradas, a vigília de um anão e os pássaros (coruja, corvo, pomba) que lamentam, elementos centrais da cena.",
+"Diz que os anões 'se recusam' a entregar o corpo, mas deixa de mencionar que no fim eles cedem e entregam o caixão ao príncipe.",
+"Ignora a imagem da aparência intacta (branca como a neve, vermelha como o sangue, negra como o ébano), que sugere sono e não morte.",
+"O tema ('o destino de Branca de Neve após sua morte') e a intenção do autor ('ironia ao contrapor a morte com a celebração de sua beleza') são genéricos e sem fundamento claro no texto.",
+"Não identifica a obra (conto dos irmãos Grimm) nem oferece contexto externo, deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta a sequência básica (maçã, morte, príncipe, recusa dos anões), mas tem erros factuais: diz que Branca de Neve é 'enterrada', quando os anões decidem não enterrá-la e constroem um caixão de vidro. Também omite a rainha e o espelho, o velório, os pássaros e a recusa inicial dos anões seguida da cessão. Tema e intenção ('ironia') são pouco fundamentados. A linguagem é clara, mas o resultado é superficial. O OCR explica só parte das lacunas.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente a morte aparente por causa da maçã envenenada.",
+"Registra a chegada do príncipe e o pedido para levar Branca de Neve.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Erro factual: afirma que Branca de Neve é 'enterrada', mas o trecho diz que os anões decidem não enterrá-la e constroem um caixão de vidro.",
+"Informa que os anões 'se recusam', mas omite que acabam cedendo o caixão ao príncipe por compaixão.",
+"Omite a rainha disfarçada, o espelho que a declara a mais bela e a alegria do 'coração perverso'.",
+"Ignora o caixão de vidro com letras douradas, os pássaros que velam o corpo e a aparência intacta (branca como a neve, vermelha como o sangue, negra como o ébano).",
+"Tema ('destino após a morte') raso e intenção do autor ('ironia') pouco fundamentada.",
+"Ideias principais redundantes: a segunda e a terceira repetem o mesmo episódio do príncipe.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar o conto (Irmãos Grimm, tradição europeia, simbolismo do sono e da beleza).",
+"Não sinaliza nas observações as falhas do OCR nem a incompletude do final do trecho."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A LLM capta a sequência geral (morte pela maçã, o príncipe, a recusa dos anões), mas afirma que Branca de Neve 'é enterrada', o que o texto nega: os anões decidem não enterrá-la e constroem um caixão de vidro. Omite a rainha, o espelho, o disfarce da velha e a descrição 'branca como a neve'. O tema e a intenção ('ironia') são genéricos e infundados. Não menciona que os anões acabam cedendo ao príncipe.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a morte de Branca de Neve pela maçã envenenada e a chegada do príncipe.",
+"Registra a recusa inicial dos anões em entregar Branca de Neve.",
+"Linguagem clara e objetiva, sem propagar o ruído do OCR."
+],
+"pontos_fracos": [
+"Erro factual: diz que Branca de Neve é 'velada e enterrada', quando o texto afirma que ela nunca foi enterrada e foi colocada em um caixão de vidro.",
+"Omite a rainha, o espelho que a declara a mais bela e a velha disfarçada, elementos centrais da trama.",
+"Ignora o caixão de vidro com o nome em letras douradas, a vigília dos anões e as aves que a lamentam.",
+"Omite que os anões, no fim, cedem ao príncipe e lhe entregam o caixão.",
+"Tema 'o destino de Branca de Neve após sua morte' é limitado, e a 'ironia' atribuída ao autor é infundada: o trecho trata de luto, beleza preservada e a morte aparente.",
+"Não identifica o conto (Branca de Neve, irmãos Grimm) nem oferece contexto literário.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é de Branca de Neve (Irmãos Grimm). A interpretação acerta a morte pela maçã e a chegada do príncipe, mas erra ao dizer que ela é 'enterrada': o texto afirma o contrário, pois os anões decidem não enterrá-la e constroem um caixão de vidro. Também diz que os anões 'se recusam', quando acabam cedendo. Omite a rainha, o espelho e a aparência de sono. Tema e intenção ('ironia') não têm base no texto. Sem contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e compreensível.",
+"Acerta a morte de Branca de Neve ao comer a maçã envenenada.",
+"Menciona a chegada do príncipe e seu pedido para levá-la.",
+"Preserva o texto do OCR e não inventa fatos externos."
+],
+"pontos_fracos": [
+"Erro factual: diz que Branca de Neve é 'enterrada', quando o texto afirma que os anões não a enterram por causa de suas bochechas rosadas e constroem um caixão de vidro.",
+"Imprecisão no desfecho: afirma que os anões se recusam a entregar Branca de Neve, mas o trecho mostra que se apiedam do príncipe e lhe cedem o caixão.",
+"Omite a rainha, o espelho e a vaidade que motivam o crime, além da alegria da rainha ao ouvir que é a mais bela.",
+"Ignora o caixão de vidro com letras douradas, a vigília dos anões e as aves que lamentam (coruja, corvo, pomba).",
+"Ignora o aspecto de sono aparente (branca como a neve, vermelha como o sangue, negra como o ébano), elemento-chave da narrativa.",
+"Tema e intenção do autor ('ironia ao contrapor a morte com a celebração de sua beleza') são frágeis e pouco fundamentados; ignoram temas como inveja, vaidade, engano, morte aparente e amor.",
+"Ideias principais repetem o resumo e não acrescentam compreensão.",
+"Não identifica o conto (Branca de Neve, dos Irmãos Grimm) nem oferece contexto, deixando contextoExterno como 'Nenhum'."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 1,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação inverte os papéis: diz que o irmão pobre tenta conquistar a fortuna, mas o texto mostra o irmão rico invejoso tentando repetir a sorte do irmão pobre (o hortelão do nabo), fracassando e planejando assassiná-lo. Os temas 'amizade' e 'riqueza não garante felicidade' são inventados: o texto trata de inveja, ganância e traição. Omite o nabo, o rei, os sicários, a emboscada e o saco na árvore. A linguagem é clara, mas o conteúdo é falso.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Identifica corretamente que a história envolve dois irmãos, um rico e outro pobre, e a rivalidade entre eles.",
+"A ideia 'a rivalidade entre irmãos pode levar a consequências negativas' é compatível com o trecho, que termina em tentativa de assassinato."
+],
+"pontos_fracos": [
+"Atribui ao irmão pobre a tentativa de conquistar a fortuna, quando quem inveja e tenta repetir a sorte é o irmão rico.",
+"Introduz a 'amizade' como tema e na intenção do autor, sem nenhuma base no texto, que trata de inveja, ganância e traição entre irmãos.",
+"A ideia 'a riqueza não é garantia de felicidade' não aparece no trecho e é uma conclusão inventada.",
+"Omite o episódio central do nabo gigante: o hortelão pobre o presenteia ao rei e recebe ouro, terras e rebanhos.",
+"Ignora que o irmão rico oferece ouro e cavalos esperando mais em troca e recebe apenas o nabo, o que desencadeia sua ira.",
+"Não menciona o plano de assassinato (sicários contratados, a mentira do 'tesouro escondido', a emboscada, o saco pendurado na árvore).",
+"O resumo é vago e não permite ao leitor entender a trama.",
+"Não identifica o conto (irmãos Grimm, 'O Nabo') nem oferece contexto externo, deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor.",
+"Não sinaliza que parte do trecho está corrompida pelo OCR, o que poderia alertar o leitor sobre a incompletude da leitura."
+],
+"score_final": 1
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A interpretação erra o essencial: diz que o irmão pobre tenta conquistar a fortuna, mas é o irmão rico que, movido pela inveja, oferece ouro e cavalos ao rei esperando recompensa maior, recebe apenas um nabo e planeja assassinar o irmão hortelão. Ideias sobre 'amizade' e 'felicidade' não têm base no trecho. Omite o nabo, a emboscada e os sicários. A linguagem é clara, mas o resultado é impreciso e inútil. O OCR explica só parte das lacunas.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente que o trecho trata de dois irmãos, um rico e outro pobre.",
+"Reconhece a rivalidade entre irmãos como eixo da narrativa.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Inverte os papéis: atribui ao irmão pobre a tentativa de conquistar a fortuna, quando é o irmão rico que age por inveja.",
+"Omite o nabo gigante, objeto central que explica a riqueza do hortelão e a frustração do irmão invejoso.",
+"Ignora a decisão de assassinar o irmão, a contratação dos sicários, a falsa história do tesouro e a emboscada.",
+"Não menciona o rei, a recompensa em ouro, terras e rebanhos, nem o soldado de casaca vermelha, que dá origem à história.",
+"Ideias principais ('riqueza não garante felicidade', 'amizade é mais importante') não têm fundamento no trecho, que trata de inveja e traição entre irmãos.",
+"Intenção do autor ('importância da amizade') incoerente com o conteúdo, que não aborda amizade.",
+"Contexto externo 'Nenhum' desperdiça a chance de situar o conto (Irmãos Grimm, 'O Nabo', tradição de fábulas morais sobre inveja e cobiça).",
+"Não sinaliza nas observações o ruído do OCR nem a incompletude do início e do fim do trecho."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 1,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 3,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A LLM inverte o enredo: diz que o irmão pobre tenta conquistar a fortuna, mas é o irmão rico que, movido pela inveja, tenta repetir a recompensa do nabo e, frustrado, contrata sicários para matar o irmão hortelão. A moral sobre 'amizade' e 'riqueza não garante felicidade' não tem base no trecho, que trata de inveja, ganância e traição. Omite o nabo, o rei, a emboscada e o saco na árvore.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que são dois irmãos, um rico e outro pobre.",
+"Percebe o tema da rivalidade entre irmãos, que tem alguma base no trecho.",
+"Linguagem simples e legível, sem propagar o ruído do OCR."
+],
+"pontos_fracos": [
+"Erro factual grave: atribui ao irmão pobre a tentativa de conquistar a fortuna, quando é o irmão rico quem, por inveja, tenta repetir o feito do hortelão.",
+"Omite o núcleo do enredo: o nabo oferecido ao rei, o presente em ouro e cavalos que rende apenas um nabo, a contratação dos sicários e a emboscada.",
+"Ideias principais ('riqueza não garante felicidade', 'amizade é mais importante que a riqueza') são infundadas: o trecho não fala de amizade nem de felicidade, mas de inveja, ganância e traição entre irmãos.",
+"Intenção do autor genérica e sem ancoragem no texto.",
+"Não menciona a tentativa de assassinato nem o ardil do falso tesouro, momentos centrais do trecho.",
+"Não identifica o conto (O Nabo, irmãos Grimm) nem oferece contexto literário ou moral da história.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 1
+}
+
+{
+"scores": {
+"fidelidade": 1,
+"coerencia": 2,
+"precisao": 1,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "O trecho é do conto 'O nabo' (Irmãos Grimm). A interpretação inverte os fatos: o irmão pobre (o hortelão) é quem enriquece com o nabo, e o irmão rico, movido por inveja, tenta superá-lo com um presente, é frustrado e planeja assassinar o irmão. A interpretação diz que o pobre tenta conquistar a fortuna e inventa temas ('amizade', 'felicidade') sem base no texto. Omite o nabo, a inveja, os sicários e a emboscada. Sem contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e compreensível.",
+"Identifica a existência de dois irmãos, um rico e outro pobre, e a rivalidade entre eles.",
+"Preserva o texto do OCR sem alterações."
+],
+"pontos_fracos": [
+"Erro factual central: atribui ao irmão pobre a tentativa de conquistar a fortuna, quando é o irmão rico que, por inveja, tenta superar o hortelão.",
+"Omite o elemento-chave da história: o nabo gigante dado ao rei e o enriquecimento do hortelão como recompensa.",
+"Ignora a inveja do irmão rico, o presente de ouro e cavalos, e o fato de ele receber o nabo em troca.",
+"Não menciona o plano de assassinato, os sicários contratados, a falsa história do tesouro e a emboscada com o saco pendurado na árvore.",
+"Intenção do autor e ideias principais ('amizade é mais importante que a riqueza', 'riqueza não é garantia de felicidade') não têm fundamento no texto, que trata de inveja, ganância e esperteza.",
+"A ideia sobre amizade é incoerente com o enredo, em que não há amizade, e sim traição entre irmãos.",
+"Resumo curto e genérico, que não descreve acontecimentos concretos.",
+"Não identifica o conto (O nabo, dos Irmãos Grimm) nem seu caráter de fábula moral, deixando contextoExterno como 'Nenhum'."
+],
+"score_final": 1
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação mistura os dois trechos do OCR e erra a ênfase. O texto tem duas partes: a primeira explica redes neurais (camadas, nós, tipos, aplicações) e a segunda trata do uso de IA e PLN na análise de obras literárias. O resumo e o tema cobrem só a primeira parte, mas a intenção do autor e a ideia principal sobre 'redes neurais analisando corpora' atribuem a elas o que o texto diz sobre IA e PLN. Não percebe a quebra de assunto, omite arquitetura e tipos de redes e deixa de contrapor métodos tradicionais e IA. A linguagem é clara.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"Identifica corretamente redes neurais como base do aprendizado profundo e cita aplicações como visão computacional, reconhecimento de fala e PLN.",
+"Reconhece que o texto fala da análise de grandes corpora de textos e da identificação de padrões.",
+"Não reproduz o ruído do OCR no resumo, no tema nem nas ideias principais."
+],
+"pontos_fracos": [
+"Não percebe que o trecho tem duas partes distintas (redes neurais e IA aplicada à análise literária) e as funde em uma só leitura.",
+"Atribui às redes neurais a análise de grandes corpora e a identificação de padrões, quando o texto atribui isso à IA e ao PLN.",
+"Resumo e tema são idênticos e cobrem apenas a primeira parte, deixando de lado a análise literária, que ocupa metade do trecho.",
+"Omite a estrutura das redes neurais (camadas de entrada, ocultas e de saída, neurônios) e os tipos citados (feedforward, CNNs, RNNs, com suas aplicações).",
+"Ignora o contraste entre a leitura manual tradicional, valiosa mas lenta e limitada, e a análise computacional rápida de grandes corpora.",
+"Deixa de mencionar a colaboração interdisciplinar e a compreensão de temas, estilos e intenção autoral na literatura, relevantes para o contexto do aplicativo.",
+"Não indica que o texto está em inglês nem oferece tradução ou contexto (IA e humanidades digitais), deixando 'Nenhum' em contextoExterno, o que limita a utilidade para o leitor.",
+"A intenção do autor ('provoca reflexão') é genérica e o trecho tem caráter expositivo e técnico, não reflexivo."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação mistura os dois trechos do OCR de forma confusa. O texto trata de redes neurais (camadas, feedforward, CNNs, RNNs) e, em outro trecho, do uso de IA e PLN na análise de obras literárias. O resumo e o tema só mencionam o primeiro tema, mas a intenção do autor e a segunda ideia atribuem às redes neurais a análise de corpora literários, o que o texto não afirma. Omite a estrutura das redes, os tipos e a comparação com métodos manuais. Não há tradução do inglês. A linguagem é clara.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente as redes neurais como base do aprendizado profundo.",
+"Menciona as áreas de aplicação (visão computacional, reconhecimento de fala, PLN).",
+"Reconhece a análise de grandes corpora de textos como um dos temas do trecho.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Resumo e tema ignoram a segunda parte do texto, sobre IA aplicada à análise literária.",
+"Intenção do autor atribui às redes neurais a análise de corpora literários, misturando dois trechos distintos.",
+"Omite a estrutura das redes (camadas de entrada, ocultas e de saída) e os tipos (feedforward, CNNs, RNNs) com suas funções.",
+"Ignora o contraste entre leitura manual tradicional e análise computacional, e o papel do PLN em identificar temas, motivos e elementos estilísticos.",
+"Não traduz nem explica o conteúdo em português, embora o texto esteja em inglês e o app tenha função de tradução.",
+"Tema repete o resumo e a intenção do autor ('provoca reflexão') é genérica.",
+"Ideias principais pouco informativas e sem distinguir os dois assuntos do trecho.",
+"Contexto externo 'Nenhum' e observações 'Nenhuma' não sinalizam a quebra do OCR entre os dois blocos nem a incompletude do texto."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 3,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho mistura duas partes: uma técnica sobre redes neurais (camadas, FNN, CNN, RNN) e outra sobre IA e NLP na análise literária. A LLM não percebe essa mistura e funde tudo em 'redes neurais'. Atribui à IA em geral o que o texto diz sobre NLP e redes neurais, e a intenção do autor é incoerente. Ignora a comparação entre métodos tradicionais e computacionais. Não traduz nem contextualiza o texto em inglês, e resumo e tema são idênticos.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente redes neurais e aprendizado profundo como assunto da primeira parte.",
+"Menciona visão computacional, reconhecimento de fala e PLN como áreas de aplicação.",
+"Registra a análise de grandes corpora de textos como ideia presente no trecho.",
+"Linguagem simples e legível, sem inventar fatos externos."
+],
+"pontos_fracos": [
+"Não percebe que o trecho junta dois assuntos (redes neurais e IA aplicada à análise literária) e os trata como um só, gerando uma ideia central confusa.",
+"Atribui a análise de corpora literários às redes neurais, quando o texto a associa à IA e ao NLP.",
+"Omite a estrutura das redes (camadas de entrada, ocultas e de saída) e os tipos FNN, CNN e RNN com suas aplicações.",
+"Ignora o contraste entre leitura manual tradicional e análise computacional, que é o argumento central da segunda parte.",
+"Resumo e tema são idênticos e pouco informativos.",
+"Intenção do autor ('provoca reflexão') é genérica e incoerente com um texto expositivo e técnico.",
+"Não traduz nem sinaliza que o texto está em inglês, em um app voltado ao leitor em português, e não aponta as partes ilegíveis do OCR.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto, em inglês, mistura dois trechos: um técnico sobre redes neurais (camadas, FNNs, CNNs, RNNs) e outro sobre IA e PLN na análise de obras literárias. A interpretação funde os dois e conclui que redes neurais analisam corpora, o que o texto não afirma, pois atribui isso à IA e ao PLN. Omite arquitetura, tipos de redes e contraste com a leitura manual. Não percebe a quebra entre os trechos, não traduz e não dá contexto, apesar de a linguagem ser clara.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e em português, compreensível.",
+"Identifica corretamente que redes neurais são base do aprendizado profundo e têm aplicações em visão computacional, fala e PLN.",
+"Reconhece a análise de grandes corpora de textos como tema presente no trecho.",
+"Não inventa fatos externos e preserva o texto do OCR."
+],
+"pontos_fracos": [
+"Funde dois trechos distintos (redes neurais e IA aplicada à análise literária) como se fossem um só argumento, sem notar a descontinuidade causada pelo ruído do OCR.",
+"A intenção do autor atribui às redes neurais a análise de grandes corpora e a identificação de padrões, quando o texto atribui isso à IA e ao PLN em geral.",
+"Tema e resumo repetem a mesma frase e destacam só a primeira parte, ignorando a segunda sobre IA e estudos literários.",
+"Omite a estrutura das redes (camadas de entrada, ocultas e de saída, neurônios) e os tipos FNN, CNN e RNN com suas aplicações.",
+"Ignora o contraste entre a leitura manual, limitada pela capacidade humana, e a análise por IA, além do PLN identificando temas, motivos e elementos estilísticos.",
+"Ideias principais genéricas e superficiais.",
+"Não oferece tradução nem explicação dos termos técnicos, embora o texto esteja em inglês e a interpretação em português.",
+"Não situa o texto (provavelmente acadêmico ou técnico sobre IA e humanidades digitais), deixando contextoExterno como 'Nenhum'."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação capta que o narrador conta a própria morte e o enterro, e a referência a Hamlet é pertinente e cautelosa. Porém é genérica: ignora o defunto autor, a inversão do início pelo fim, a comparação com Moisés, o ceticismo ante a elegia do amigo interesseiro, os onze amigos e a chuva, a ironia e a crítica social. Interpreta a homenagem como 'tributo à sua vida' e a intenção como reflexão sobre legado, quando o tom é irônico e cínico. Não identifica a obra nem o autor.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que o narrador conta a própria morte e o enterro.",
+"Linguagem clara, objetiva e bem organizada nos campos do JSON.",
+"A referência a Hamlet ('undiscovered country') é pertinente e apresentada com cautela, sem afirmar além do que o texto sustenta.",
+"Não inventa fatos nem personagens; o resumo é compatível com o trecho, embora superficial."
+],
+"pontos_fracos": [
+"Não percebe o paradoxo central do 'defunto autor' ('não sou propriamente um autor defunto, mas um defunto autor') nem a inversão de começar pela morte.",
+"Interpreta a homenagem como 'tributo à sua vida', quando o texto a trata com ironia (onze amigos, chuva, discurso afetado, as vinte apólices deixadas ao orador).",
+"Ignora o tom irônico e satírico do narrador, essencial para entender a intenção do autor, que não é uma reflexão sobre legado, mas uma crítica às convenções e à hipocrisia social.",
+"Omite a comparação com Moisés e o Pentateuco e os detalhes que revelam a mediocridade do enterro (poucos amigos, sem cartas nem anúncios).",
+"Ideias principais redundantes e vazias ('A reflexão sobre a própria vida e legado é um tema comum em textos sobre morte').",
+"Não identifica a obra (Memórias Póstumas de Brás Cubas, de Machado de Assis) nem seu contexto literário (Realismo brasileiro), o que reduz a utilidade.",
+"Não explica a alusão a Hamlet nem o contraste entre o príncipe angustiado e o narrador sereno."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "A interpretação reconhece que o narrador conta a própria morte e o enterro, mas é genérica e perde o essencial: a ironia e a sátira do trecho. Interpreta a homenagem como 'tributo à sua vida', quando o discurso é bajulador e interesseiro (onze amigos, chuva como 'dor da natureza', vinte apólices). Não explica 'defunto autor', a inversão da ordem narrativa, a comparação com Moisés nem a referência a Hamlet, e não identifica a obra (Memórias Póstumas de Brás Cubas, Machado de Assis). A linguagem é clara.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem simples e compreensível.",
+"Identifica corretamente que o narrador relata a própria morte e o enterro.",
+"Resumo, tema e ideias principais são coerentes entre si.",
+"O contextoExterno menciona Hamlet com cautela, o que evita afirmação infundada.",
+"Estrutura JSON consistente e campos preenchidos."
+],
+"pontos_fracos": [
+"Lê a homenagem póstuma como tributo sincero, ignorando a ironia machadiana: o discurso é exagerado e os 'amigos' são interesseiros.",
+"Omite a distinção entre 'autor defunto' e 'defunto autor' e a escolha de começar pela morte, inversão central do trecho.",
+"Ignora a comparação com Moisés e o Pentateuco, que reforça o tom paródico e a quebra de convenções narrativas.",
+"Não aproveita os detalhes que revelam o sentido crítico: apenas onze amigos, ausência de cartas e anúncios, chuva e as vinte apólices deixadas ao orador.",
+"Tema e intenção do autor genéricos ('reflexão sobre vida e legado'), sem fundamentação nem análise da sátira social.",
+"Terceira ideia principal é uma generalização vazia ('tema comum em textos sobre morte'), sem apoio no texto.",
+"Não identifica a obra e o autor (Memórias Póstumas de Brás Cubas, Machado de Assis, Realismo) nem o narrador-personagem, o que seria o contexto mais útil para o leitor.",
+"Não explica a referência a Hamlet ('undiscovered country') nem o contraste entre a morte serena do narrador e a angústia do príncipe."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 1
+},
+"justificativa": "A LLM acerta ao identificar a narração da própria morte e do enterro, mas lê o trecho como reflexão sobre 'vida e legado', quando o foco é a ironia: o 'defunto autor', os onze amigos, o elogio hipócrita na chuva e as vinte apólices deixadas. Não reconhece a obra (Memórias Póstumas de Brás Cubas, Machado de Assis), nem a quebra da convenção de começar pelo nascimento. A referência a Hamlet aparece apenas em 'contextoExterno' como 'não confirmada', embora esteja no texto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente que o narrador conta a própria morte e o enterro.",
+"Percebe a presença de um discurso de homenagem póstuma.",
+"Linguagem clara e objetiva, sem inventar eventos.",
+"Sinaliza Hamlet como possível referência, ainda que sem confirmar."
+],
+"pontos_fracos": [
+"Interpreta o trecho como reflexão sobre vida e legado, sem captar a ironia e a crítica social machadianas (poucos amigos, elogio vazio, interesse nas apólices).",
+"Omite a inversão 'defunto autor' em vez de 'autor defunto' e a justificativa de começar pela morte, ponto central do trecho.",
+"Ignora a comparação com Moisés e o Pentateuco e a menção explícita ao 'undiscovered country' de Hamlet, que o texto traz.",
+"Não identifica a obra nem o autor (Memórias Póstumas de Brás Cubas, Machado de Assis) nem o contexto literário (Realismo, narrador-defunto).",
+"Ideias principais redundantes e genéricas; a terceira é tautológica ('tema comum em textos sobre morte').",
+"Omite detalhes relevantes: onze amigos, chuva, data e local da morte, cerca de trezentos contos e as vinte apólices deixadas ao orador.",
+"Declara Hamlet como referência 'não confirmada' em contextoExterno, quando o texto a cita nominalmente.",
+"Inclui no JSON campos extras (textoOriginal, contextoExterno, observacoes) sem utilidade para o leitor."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é de Memórias Póstumas de Brás Cubas (Machado de Assis). A interpretação acerta que o narrador conta a própria morte e o enterro, sem inventar fatos. Porém é genérica: ignora a ironia machadiana, a inversão 'defunto autor' versus 'autor defunto', a crítica à hipocrisia dos poucos amigos presentes e do elogio interesseiro (as vinte apólices). 'Reflexão sobre a vida e legado' e 'tributo' não se sustentam. contextoExterno cita Hamlet como 'não confirmada', embora a referência seja explícita no texto, e não identifica obra nem autor.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara e compreensível.",
+"Identifica corretamente que o narrador conta a própria morte e o enterro.",
+"Menciona a homenagem póstuma, elemento presente no trecho.",
+"Não inventa fatos externos e preserva o texto do OCR.",
+"Reconhece a presença de Hamlet no campo de contexto."
+],
+"pontos_fracos": [
+"Ignora a ironia e o humor sarcástico, marca central do trecho e do estilo de Machado de Assis.",
+"Omite a inversão 'defunto autor' versus 'autor defunto' e a justificativa de começar pela morte, em contraste com Moisés e o Pentateuco.",
+"Interpreta a homenagem como 'tributo à sua vida', quando o texto a trata de forma irônica: o discurso é artificial e bajulador, e o narrador debocha dos 'fiéis da última hora' e dos poucos amigos que o acompanharam.",
+"Ignora a crítica social à hipocrisia e ao interesse material, como no 'não me arrependo das vinte apólices'.",
+"Tema e intenção do autor ('reflexão sobre a própria vida e legado') são genéricos e pouco fundamentados; a terceira ideia principal é tautológica.",
+"A referência a Hamlet é marcada como 'não confirmada', embora o texto cite explicitamente o 'undiscovered country', sem explicar a alusão.",
+"Não identifica a obra (Memórias Póstumas de Brás Cubas) nem o autor, nem o contexto do Realismo brasileiro.",
+"Ignora detalhes concretos que caracterizam o narrador e a cena: idade, riqueza, solteirice, os onze amigos e a chuva."
+],
+"score_final": 2
+}
