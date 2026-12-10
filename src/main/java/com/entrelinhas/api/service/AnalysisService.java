@@ -89,7 +89,7 @@ public class AnalysisService {
         String texto = extrairTexto(imagem);
 
         Resource resource = resourceLoader.getResource(
-                "classpath:prompts/interpretacao-simples.txt"
+                "classpath:prompts/PromptA.txt"
         );
 
         try (var inputStream = resource.getInputStream()) {
