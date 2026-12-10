@@ -1467,3 +1467,1362 @@
 ],
 "score_final": 2
 }
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 5,
+"completude": 3,
+"utilidade": 3
+},
+"justificativa": "A interpretação reflete bem o trecho: apresenta o LINA como modelo híbrido (PLN, aprendizado profundo, análise de sentimentos), o corpus diverso e a comparação com a crítica tradicional. É clara e coerente, sem invenções relevantes. Porém é pouco completa: omite os limites da IA na captura do sentido literário, as preocupações éticas (viés), a organização do artigo e a ausência de tradução e contexto. A intenção do autor está plausível, mas sem fundamentação explícita.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resumo fiel ao núcleo do texto, sem informações inventadas.",
+"Linguagem clara, objetiva e bem estruturada nos campos do JSON.",
+"Ideias principais coerentes com o conteúdo (modelo híbrido, corpus diverso, comparação com a crítica tradicional).",
+"Soube contornar o ruído do OCR e identificou corretamente o modelo LINA."
+],
+"pontos_fracos": [
+"Não aborda os desafios discutidos no texto: ambiguidade literária, limites da IA e viés ético.",
+"Intenção do autor um pouco genérica, sem mencionar o equilíbrio entre computação e interpretação humana como complemento à crítica tradicional.",
+"Não traz tradução, contexto histórico ou referências, e o campo de contexto externo ficou como 'Nenhum'.",
+"Mantém 'textoOriginal' com erros de OCR sem sinalizar a baixa qualidade da extração."
+],
+"score_final": 4
+}
+
+{"scores":{"fidelidade":4,"coerencia":5,"precisao":4,"clareza":5,"completude":3,"utilidade":4},"justificativa":"A interpretação reflete bem o núcleo do trecho: o modelo LINA híbrido (PLN, aprendizado profundo, análise de sentimentos), o corpus diverso e a comparação com a crítica tradicional. É coerente e clara. Falha ao omitir limitações da IA (ambiguidade, metáfora, viés, ética) e o foco no ensino de inglês. Traduz 'Al' como 'AI' sem problemas, e o erro de OCR não foi penalizado.","veredito_final":"Aprovado","pontos_fortes":["Resumo fiel ao propósito central do trecho: apresentação e validação do modelo LINA.","Ideias principais bem alinhadas ao texto, sem informações inventadas.","Linguagem clara, objetiva e em português acessível.","Intenção do autor (combinar IA e interpretação humana) condizente com o trecho, que fala em complementar a crítica tradicional preservando as nuances humanas.","Lidou bem com o ruído do OCR, sem propagar trechos ilegíveis."],"pontos_fracos":["Omite as limitações discutidas no texto: IA não capta ambiguidade, metáfora e nuance cultural, e faltam intuição crítica e raciocínio filosófico.","Não menciona as preocupações éticas (viés dos dados, justiça interpretativa, papel humano).","Ignora o foco em ensino da língua inglesa e os quatro componentes do framework (análise sintática, temática com Transformers, sentimentos, contexto histórico-intertextual).","Não inclui a estrutura do artigo (seções 2 a 5) nem contexto adicional, deixando 'contextoExterno' vazio.","Tema formulado de modo genérico, sem destacar a tensão entre computação e interpretação humana."],"score_final":4}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 5,
+"completude": 3,
+"utilidade": 3
+},
+"justificativa": "A interpretação reflete bem o núcleo do trecho: o LINA combina PLN, aprendizado profundo e análise de sentimentos, é validado em um corpus diverso e comparado à crítica tradicional. Não há invenções graves, e a linguagem é clara. Porém, omite elementos relevantes: limitações da IA (ambiguidade, metáfora, nuance cultural), questões éticas (viés de dados), os componentes do framework (análise sintática, temática, de sentimentos, contexto histórico) e o foco no ensino de inglês. Não há tradução nem contexto externo, e o trecho OCR está truncado e com ruído.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resumo fiel ao propósito central do estudo e ao modelo LINA.",
+"Linguagem clara, objetiva e bem estruturada em JSON.",
+"Intenção do autor (unir IA e interpretação humana) é coerente com o texto sobre complementaridade e preservação das nuances humanas.",
+"Não inventa informações nem usa contexto externo, declarando 'Nenhum' de forma honesta."
+],
+"pontos_fracos": [
+"Omite a discussão sobre as limitações da IA em captar significado literário (ambiguidade, metáfora, nuances culturais).",
+"Não menciona as preocupações éticas (viés de dados, justiça interpretativa, papel humano).",
+"Ideias principais não detalham os componentes do LINA (análise sintática, temática via Transformers, sentimentos, contexto histórico e intertextual).",
+"Não cita o foco no ensino de língua inglesa nem a organização do artigo.",
+"Não sinaliza que o trecho está truncado e com erros de OCR, nem oferece tradução para o leitor lusófono."
+],
+"score_final": 4
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 5,
+"completude": 3,
+"utilidade": 3
+},
+"justificativa": "A interpretação é fiel ao núcleo do texto: apresenta o LINA, seus componentes (PLN, aprendizado profundo, análise de sentimentos), a validação com corpus diverso e a comparação com a crítica tradicional. É clara e coerente, e não inventa informações. Porém, omite pontos relevantes: limitações da IA (ambiguidade, metáfora, nuance cultural), questões éticas (viés, equidade interpretativa) e a estrutura do artigo. A intenção do autor está um pouco genérica, e o texto é um trecho em inglês sem tradução ou contexto.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resumo e ideias principais fiéis ao conteúdo, sem invenções.",
+"Identifica corretamente o LINA e suas três técnicas centrais (PLN, aprendizado profundo, análise de sentimentos).",
+"Linguagem simples, objetiva e bem estruturada em JSON.",
+"Menciona a validação com corpus diverso e a comparação com métodos tradicionais, incluindo os critérios de precisão, profundidade interpretativa e valor pedagógico."
+],
+"pontos_fracos": [
+"Ignora os desafios discutidos no texto (limites da IA para captar sentido literário, ambiguidade, metáforas) e as questões éticas (viés e equidade).",
+"A intenção do autor não destaca o equilíbrio entre computação e investigação humanista, nem o foco no ensino de língua inglesa.",
+"Não oferece tradução, contexto ou referências, o que reduz a utilidade para um leitor que enfrenta um texto em inglês.",
+"Inclui o texto original com erros de OCR sem sinalizar ou indicar a qualidade da extração."
+],
+"score_final": 4
+}
+
+{
+
+"scores": {
+
+"fidelidade": 4,
+
+"coerencia": 4,
+
+"precisao": 3,
+
+"clareza": 5,
+
+"completude": 3,
+
+"utilidade": 3
+
+},
+
+"justificativa": "A interpretação é fiel ao trecho: apresenta corretamente o modelo LINA (PLN, aprendizado profundo e análise de sentimentos), sua validação em corpus diverso e a comparação com a crítica tradicional. É clara e coerente. Porém omite as limitações da IA em captar sentido literário (ambiguidade, metáfora, nuance cultural), as questões éticas e o foco no ensino de inglês. A intenção ('combinar IA com interpretação humana') é parcialmente extrapolada. Faltam tradução e contexto.","veredito_final": "Aprovado",
+
+"pontos_fortes": [
+
+"Resumo e ideias principais correspondem fielmente à descrição do LINA e de seus componentes.",
+
+"Registra a validação em corpus diverso e a comparação com métodos tradicionais (precisão, profundidade interpretativa e valor pedagógico).",
+
+"Linguagem clara, objetiva e coerente entre os campos.",
+
+"Não inventa informações relevantes."
+
+],
+
+"pontos_fracos": [
+
+"Omite a discussão central sobre as limitações da IA para captar o sentido literário (ambiguidade, metáfora, nuance cultural) e as implicações éticas (viés, equidade interpretativa).",
+
+"Não menciona o foco em ensino e crítica de textos em língua inglesa nem a estrutura do artigo (seções 2 a 5).",
+
+"Ideias 1 e o resumo são redundantes, e o tema usa 'Al' sem corrigir o erro de OCR para 'AI'.",
+
+"Intenção do autor ('combinar IA com interpretação humana') é uma inferência pouco explícita; o texto fala em ferramenta complementar à crítica tradicional.",
+
+"Não fornece tradução nem contexto, embora o texto original esteja em inglês."
+
+],
+
+"score_final": 4
+
+}
+---
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é a crítica de Aristóteles (Ética a Nicômaco, I) à Ideia platônica do Bem. A interpretação capta o tema geral e a distinção entre bens em si e bens úteis, mas deturpa o argumento central: o texto usa a multiplicidade das ciências para refutar a Ideia única do Bem, e não para refletir de modo neutro. Omite Aristóteles, Platão, os pitagóricos e o argumento do 'bem em si'. A clareza é boa, mas a utilidade é limitada.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica o tema geral (natureza do bem) e a relação com as ciências.",
+"Registra a distinção entre bens em si mesmos e bens úteis.",
+"Linguagem clara e campos do JSON bem estruturados."
+],
+"pontos_fracos": [
+"Apresenta o argumento como reflexão aberta, quando é uma refutação da tese platônica de uma Ideia única do Bem.",
+"Não identifica autor, obra nem interlocutores (Aristóteles, Platão, pitagóricos, Espeusipo), embora o contexto seja reconhecível.",
+"Ignora argumentos centrais: 'homem em si', o bem eterno que não é mais bem e a unidade na coluna dos bens.",
+"A ideia 'a filosofia sobre o bem é complexa e multifacetada' é genérica e não fundamentada no texto.",
+"A intenção do autor é vaga e deixa de apontar o caráter crítico e argumentativo do trecho.",
+"Mantém o textoOriginal com ruídos de OCR sem sinalizar, e deixa contexto externo como 'Nenhum', embora o contexto histórico-filosófico fosse essencial."
+],
+"score_final": 2
+}
+
+{"scores":{"fidelidade":3,"coerencia":4,"precisao":3,"clareza":5,"completude":2,"utilidade":3},"justificativa":"O texto é da Ética a Nicômaco (Aristóteles), crítica à Ideia platônica do Bem. A interpretação capta a pluralidade das ciências e a distinção entre bens em si e úteis, mas é genérica e atribui a 'um filósofo' sem identificar a crítica a Platão e aos platônicos. A segunda ideia principal é útil, a terceira é vazia. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Linguagem clara, objetiva e acessível.","Identifica corretamente a pluralidade das ciências em relação aos bens, ponto central do trecho.","Registra a distinção entre bens em si mesmos e bens úteis, fiel ao texto.","Não inventa conteúdo e não propaga o ruído do OCR."],"pontos_fracos":["Não identifica o contexto: Aristóteles, Ética a Nicômaco, e a crítica à Ideia do Bem de Platão; 'o filósofo' fica vago.","Não menciona os argumentos principais: o 'homem em si' versus o homem particular, e o bem eterno não ser mais bem, como o branco que dura mais.","Ignora os pitagóricos e Espeusipo, e o campo 'contextoExterno' ficou como 'Nenhum', embora o trecho permita contextualização.","A primeira ideia principal ('a ciência do bem é múltipla') é imprecisa: o texto argumenta que não há uma ciência única dos bens, e a intenção do autor é genérica.","A terceira ideia ('tema complexo e multifacetado') é vaga e pouco informativa para o leitor."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é da Ética a Nicômaco (Aristóteles), crítica à Ideia platônica do Bem. A interpretação capta superficialmente a multiplicidade das ciências e a distinção entre bens em si e úteis, mas erra o ponto central: Aristóteles refuta a tese platônica de um Bem universal único. O resumo diz que o filósofo 'questiona' e o tema é vago. Não identifica autor, obra, Platão, Espeusipo nem pitagóricos. Ideias genéricas e a terceira é vazia. O OCR ruidoso não explica essas omissões.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem estruturada no formato JSON.",
+"Identifica corretamente que as ciências do bem são múltiplas, com base no argumento da oportunidade, da moderação e de suas diferentes disciplinas.",
+"Registra a distinção entre bens em si mesmos e bens úteis, presente no trecho final.",
+"Não inventa informações externas e declara 'Nenhum' em contexto externo."
+],
+"pontos_fracos": [
+"Não percebe que o trecho é uma crítica à teoria platônica da Ideia do Bem, que é o eixo argumentativo do texto.",
+"Não identifica a autoria nem a obra (Aristóteles, Ética a Nicômaco, Livro I), apesar de pistas claras como 'Espeusipo', 'platônicos' e a paginação '1096 b'.",
+"A intenção do autor é genérica ('provoca reflexão'), quando o texto é argumentativo e refutatório.",
+"A terceira ideia principal é vazia e não acrescenta compreensão.",
+"Omite o argumento do 'homem em si' e o do 'bem eterno não é mais bem', além de não mencionar pitagóricos e Espeusipo.",
+"Não fornece contexto histórico-filosófico nem sinaliza o ruído do OCR, que prejudica a leitura."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é de Aristóteles (Ética a Nicômaco, I, 6), uma crítica à Ideia platônica do Bem. A interpretação capta superficialmente a multiplicidade das ciências e a distinção entre bens em si e bens úteis, mas erra ao dizer que o filósofo 'questiona' o tema genericamente, sem identificar a polêmica com os platônicos. Omite o argumento do 'homem em si', do bem eterno e dos pitagóricos/Espeusipo. A ideia principal 'a filosofia sobre o bem é complexa' é vazia. Sem autor, obra ou contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem estruturada.",
+"Identifica corretamente a multiplicidade das ciências em oposição a uma ciência única do bem.",
+"Aponta a distinção entre bens em si mesmos e bens úteis, central no trecho.",
+"Não inventa informações grosseiramente falsas."
+],
+"pontos_fracos": [
+"Não identifica a crítica de Aristóteles à teoria platônica das Ideias, núcleo argumentativo do trecho.",
+"Omite argumentos centrais: o 'homem em si', o bem eterno não ser mais bem e a posição dos pitagóricos/Espeusipo.",
+"A ideia principal 'a filosofia sobre o bem é complexa e multifacetada' é genérica e não agrega compreensão.",
+"A intenção do autor é vaga ('provoca reflexão'), quando o texto é claramente argumentativo e polêmico.",
+"O campo contextoExterno é 'Nenhum', embora o trecho seja reconhecível (Ética a Nicômaco, 1096a-b) e o contexto filosófico fosse essencial.",
+"Não sinaliza o ruído do OCR nem esclarece a lacuna no início do trecho."
+],
+"score_final": 2
+}
+
+{
+
+"scores": {
+
+"fidelidade": 3,
+
+"coerencia": 3,
+
+"precisao": 2,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "O trecho é da Ética a Nicômaco (Aristóteles, Livro I) e critica a Ideia platônica do Bem: se fosse uma só, haveria uma só ciência, mas as ciências são muitas; o 'bem em si' não difere dos bens particulares enquanto 'bem'; distingue bens em si e bens úteis. A interpretação capta superficialmente a multiplicidade das ciências e a distinção entre bens, mas omite a crítica a Platão, os pitagóricos e Espeusipo, e não identifica obra, autor nem contexto. Intenção e ideia 3 são genéricas.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"A ideia de que há várias ciências e não uma única ciência do bem corresponde ao texto.",
+
+"Registra corretamente a distinção entre bens em si mesmos e bens úteis.",
+
+"Linguagem clara e objetiva, sem invenções graves."
+
+],
+
+"pontos_fracos": [
+
+"Não identifica que o texto é uma crítica de Aristóteles à teoria platônica das Ideias, núcleo do argumento; usa apenas 'o filósofo'.",
+
+"Ideia 1 afirma que 'a ciência do bem é múltipla', formulação imprecisa: o texto argumenta que, se o bem fosse uma Ideia única, deveria haver uma só ciência, o que os fatos contradizem.",
+
+"Omite os exemplos (oportunidade na guerra e na medicina, moderação nos alimentos), o argumento do 'homem em si' e a observação de que o bem eterno não é mais bem.",
+
+"Ignora a menção aos pitagóricos e a Espeusipo e a pergunta final sobre quais coisas são boas em si (inteligência, visão, certos prazeres e honras).",
+
+"Ideia 3 ('a filosofia sobre o bem é complexa e multifacetada') e a intenção do autor são vagas e não fundamentadas no texto.",
+
+"Não oferece contexto filosófico (Platão, Ética a Nicômaco), limitando a utilidade para o leitor."
+
+],
+
+"score_final": 2
+
+}
+---
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O trecho é o 'argumento da função' de Aristóteles (Ética a Nicômaco, I). A interpretação capta a conclusão central: a função do homem é uma atividade da alma com princípio racional, e a vida inteira é necessária à felicidade. É fiel e clara, mas incompleta: omite a exclusão de plantas e animais, a analogia com o tocador de lira, o 'bem do homem' como atividade conforme a virtude, a metáfora da andorinha, além de autor e contexto. 'Narrador' é impreciso.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a tese central: a função do homem é uma atividade da alma que implica um princípio racional.",
+"Resumo e ideias principais fiéis ao texto, sem invenções.",
+"Registra a exigência de 'uma vida inteira' para a felicidade.",
+"Linguagem clara e campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Não identifica autor nem obra (Aristóteles, Ética a Nicômaco), embora o contexto seja reconhecível; chama o autor de 'narrador'.",
+"Omite o método de exclusão (nutrição, percepção) que leva ao elemento racional.",
+"Ignora a analogia do tocador de lira e a metáfora da andorinha.",
+"Não destaca que o 'bem do homem' é a atividade da alma conforme a virtude, o ponto de chegada do argumento.",
+"A segunda ideia principal é vaga e a intenção do autor é genérica, sem apontar o caráter argumentativo do trecho.",
+"Mantém textoOriginal com erros de OCR sem sinalizar e deixa contexto externo como 'Nenhum'."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":4,"coerencia":4,"precisao":3,"clareza":5,"completude":3,"utilidade":3},"justificativa":"O trecho é da Ética a Nicômaco (Aristóteles, o argumento da função do homem). A interpretação capta o núcleo: a função humana é a atividade da alma com princípio racional, e a felicidade exige uma vida inteira. Contudo, chama Aristóteles de 'narrador', não identifica a obra e omite o argumento por analogia (lira) e a definição do bem. Falhas do OCR não foram penalizadas.","veredito_final":"Aprovado","pontos_fortes":["Linguagem clara, objetiva e acessível.","Resumo fiel à conclusão central: a função do homem é uma atividade da alma que implica um princípio racional.","Registra corretamente a ideia de 'vida inteira' como condição da felicidade, sem inventar conteúdo.","Ignora o ruído do OCR sem propagá-lo à interpretação."],"pontos_fracos":["Chama o autor de 'narrador', o que é impreciso em um tratado filosófico; não identifica Aristóteles nem a Ética a Nicômaco.","Omite a conclusão principal: o bem do homem é a atividade da alma em conformidade com a virtude, a melhor e mais completa.","Não explica o método de exclusão (nutrição, crescimento, percepção) nem a analogia do tocador de lira, essenciais ao argumento.","A segunda ideia principal é vaga e não define a virtude como excelência própria da função; a terceira omite a metáfora da andorinha.","O campo 'contextoExterno' ficou como 'Nenhum', embora o texto permita contextualização filosófica e histórica, e a intenção do autor é genérica."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O trecho é da Ética a Nicômaco (Livro I, Aristóteles), o argumento da função própria (ergon) do homem. A interpretação capta o núcleo: exclusão de nutrição e percepção, e função como atividade da alma racional. Porém, a ideia sobre virtude é incompleta e omite a conclusão central (o bem do homem é a atividade da alma conforme a virtude). Chama o autor de 'narrador', não identifica Aristóteles nem a obra, e ignora a analogia da lira e da andorinha. O ruído do OCR não explica essas falhas.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a tese central: a função do homem é uma atividade da alma que implica um princípio racional.",
+"Resume com fidelidade o raciocínio por exclusão (nutrição, crescimento e percepção compartilhadas com plantas e animais).",
+"Inclui a exigência de 'uma vida inteira' para a felicidade, ponto relevante do trecho.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar informações externas."
+],
+"pontos_fracos": [
+"Chama o autor de 'narrador' e não identifica Aristóteles nem a Ética a Nicômaco, apesar das pistas (paginação '1098 a', conceito de função e virtude).",
+"Omite a conclusão principal: o bem do homem é a atividade da alma em consonância com a virtude, e com a melhor e mais completa, se houver mais de uma.",
+"A segunda ideia principal é vaga e desconectada ('A virtude é a excelência que lhe é própria'), sem explicar a relação com o bem.",
+"Não menciona a analogia do tocador de lira nem a metáfora da andorinha, importantes para a compreensão do argumento.",
+"A intenção do autor é genérica ('provoca reflexão'), quando o texto é argumentativo e definidor.",
+"Não oferece contexto filosófico (ética aristotélica, eudaimonia) nem sinaliza o ruído do OCR."
+],
+"score_final": 3
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O texto é de Aristóteles (Ética a Nicômaco, I, 7, 1097b-1098a), o argumento da função própria do homem. A interpretação é fiel e coerente: capta a função como atividade racional da alma, a virtude e a 'vida inteira'. Porém, chama o autor de 'narrador', omite o método de exclusão (vida vegetativa e sensitiva), a analogia com o tocador de lira, a conclusão de que o bem do homem é a atividade em conformidade com a virtude, a metáfora da andorinha e o contexto filosófico.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Ideia central correta: a função do homem é uma atividade da alma que implica princípio racional.",
+"Relaciona corretamente a função à virtude como excelência própria e à necessidade de uma vida inteira para a felicidade.",
+"Linguagem clara e objetiva, sem invenções relevantes.",
+"Não é prejudicada pelos trechos corrompidos do OCR, que foram ignorados adequadamente."
+],
+"pontos_fracos": [
+"Chama o autor de 'narrador', imprecisão num texto filosófico e argumentativo.",
+"Omite o método de exclusão (nutrição, crescimento e percepção), que estrutura o argumento.",
+"Ignora a analogia com o tocador de lira e a metáfora da andorinha, e não diz que o 'bem do homem' é a atividade da alma segundo a virtude.",
+"A intenção do autor é genérica ('provoca reflexão'), pois o texto busca definir o bem humano por argumento.",
+"Sem contexto externo (Aristóteles, Ética a Nicômaco, eudaimonia, referências 1098a), o que limitaria a compreensão do leitor.",
+"O resumo para na exclusão das atividades e não cobre a conclusão sobre o bem do homem."
+],
+"score_final": 3
+}
+
+{
+
+"scores": {
+
+"fidelidade": 4,
+
+"coerencia": 4,
+
+"precisao": 3,
+
+"clareza": 4,
+
+"completude": 3,
+
+"utilidade": 3
+
+},
+
+"justificativa": "O trecho é da Ética a Nicômaco (Aristóteles), argumento da função do homem. A interpretação capta o núcleo: a função humana é uma atividade da alma com princípio racional, ligada à virtude e a uma vida inteira. É fiel e coerente, mas omite a exclusão de nutrição e percepção, o exemplo do tocador de lira, a andorinha e o bem como atividade conforme a virtude. Usa 'narrador' e não identifica obra, autor, felicidade (eudaimonia) nem contexto.","veredito_final": "Aprovado",
+
+"pontos_fortes": [
+
+"Resumo e primeira ideia principal reproduzem corretamente a conclusão central do trecho.",
+
+"Relaciona função, virtude e vida inteira, sem inventar informações.",
+
+"Linguagem clara, objetiva e coerente entre os campos.",
+
+"Mostra o método de exclusão (nutrição e crescimento) ao menos no resumo."
+
+],
+
+"pontos_fracos": [
+
+"Usa 'narrador', termo inadequado a um tratado filosófico, e não identifica a obra (Ética a Nicômaco) nem o autor (Aristóteles).",
+
+"Omite a exclusão da percepção (compartilhada com os animais) e a distinção entre as duas partes do elemento racional.",
+
+"Não menciona o exemplo do tocador de lira nem a metáfora da andorinha, centrais para o argumento.",
+
+"Ideia 2 é vaga e não explica que o bem do homem é a atividade da alma conforme a virtude mais completa.",
+
+"Intenção do autor genérica ('provoca reflexão'), sem relacionar ao objetivo de definir o bem humano e a felicidade.",
+
+"Não oferece contexto filosófico nem tradução de termos-chave, limitando a utilidade para o leitor."
+
+],
+
+"score_final": 3
+
+}
+---
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O trecho é de Aristóteles (Ética a Nicômaco, II) sobre a doutrina do meio-termo. A interpretação capta a ideia geral de que o meio-termo é louvável e cita ambição e cólera, mas comete erro conceitual: afirma que a falta do justo orgulho é 'humildade inadequada' como se fosse o meio-termo da honra, e mistura liberalidade e magnificência (que tratam de riqueza) com honra. Omite excessos, deficiências e a explicação de que muitas disposições não têm nome. Clareza boa; completude baixa.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica a ideia central: o meio-termo é louvável em todas as coisas e os extremos são censuráveis.",
+"Registra o meio-termo da cólera (calma) e o par ambição/desambição.",
+"Linguagem clara e campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Resumo confuso: menciona 'honra e desonra, liberalidade e magnificência' como temas, quando estas últimas aparecem apenas como analogia com o justo orgulho.",
+"Frase imprecisa: apresenta o meio-termo como 'justo orgulho' e 'a falta' como humildade, sem citar o excesso (pretensão) nem a estrutura excesso, meio-termo e falta.",
+"Segunda ideia principal é imprecisa: no texto, a ambição e a desambição aparecem como excesso e deficiência em relação à honra, e o meio-termo não tem nome próprio.",
+"Omite pontos relevantes: a falta de nomes para muitas disposições, a irascibilidade e a apatia, e os três meios-termos ligados à verdade, ao divertimento e à afabilidade.",
+"Não identifica autor nem obra (Aristóteles, Ética a Nicômaco) e deixa contexto externo como 'Nenhum'; mantém textoOriginal com erros de OCR sem sinalizar."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":3,"coerencia":4,"precisao":3,"clareza":4,"completude":2,"utilidade":3},"justificativa":"O trecho é da Ética a Nicômaco (Aristóteles, virtudes como meio-termo). A interpretação capta a ideia central do meio-termo, mas o resumo mistura conceitos: lista 'liberalidade e magnificência' como se fossem o tema, e define 'a falta' como humildade inadequada sem citar o excesso (pretensão). Omite ambição, irascibilidade e as três virtudes sociais. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Identifica corretamente a ideia central: o meio-termo é louvável e os extremos são censuráveis.","Menciona o exemplo da cólera e da calma como meio-termo, fiel ao texto.","Linguagem clara, objetiva e acessível.","Não propaga o ruído do OCR nem inventa conteúdo."],"pontos_fracos":["O resumo é impreciso: apresenta liberalidade e magnificência como assuntos do trecho, quando são apenas uma comparação, e cita só a falta (humildade) do justo orgulho, omitindo o excesso (pretensão).","Não identifica Aristóteles nem a Ética a Nicômaco, e o campo 'contextoExterno' ficou como 'Nenhum'.","A segunda ideia principal simplifica: o texto diz que existe uma disposição intermediária sem nome, que as pessoas confundem com os extremos, e não apenas que ambição e desambição devem ser evitadas.","Omite a irascibilidade, a apatia e os três meios-termos ligados à verdade, ao divertimento e à afabilidade, além da questão dos nomes inexistentes.","Tema e intenção do autor são genéricos e pouco informativos, sem relacionar o meio-termo à teoria das virtudes."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O trecho é da Ética a Nicômaco (Livro II, Aristóteles), a doutrina do meio-termo aplicada às virtudes. A interpretação capta a ideia geral do meio-termo, mas comete erros: afirma que o 'meio-termo é o justo orgulho e a falta é humildade' como se fosse tudo sobre honra, confunde liberalidade e magnificência com temas do texto, e não identifica autor nem obra. Omite excesso, falta e meio-termo em cada virtude (orgulho, ambição, calma) e as três virtudes sociais. A ideia sobre ambição é imprecisa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a ideia central: o meio-termo é louvável e os extremos são censuráveis.",
+"Registra a correspondência entre cólera e calma como meio-termo, fiel ao trecho.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar contexto externo."
+],
+"pontos_fracos": [
+"Não identifica Aristóteles nem a Ética a Nicômaco, apesar das pistas (paginação '1108 a', doutrina do meio-termo).",
+"O resumo trata liberalidade e magnificência como temas centrais, quando aparecem apenas como comparação; o foco real é honra, ambição e cólera.",
+"Não explica a estrutura de excesso, meio-termo e falta (pretensão, justo orgulho, humildade; irascibilidade, calma, apatia).",
+"A ideia 'ambição e desambição são extremos' é imprecisa: o texto diz que o meio-termo da ambição não tem nome e que as pessoas nomeiam os extremos de forma confusa.",
+"Omite as três virtudes sociais finais (verdade, afabilidade no divertimento e na vida em geral) e a observação sobre a falta de nomes.",
+"A intenção do autor é genérica ('provoca reflexão') e não há contexto filosófico nem alerta sobre o ruído do OCR."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O texto é de Aristóteles (Ética a Nicômaco, II, 7, 1107b-1108a), sobre o meio-termo nas disposições de caráter. A ideia central (o meio-termo é louvável, os extremos são censuráveis) está correta e clara. Porém, o resumo confunde o conteúdo: afirma que o meio-termo da honra é o justo orgulho e que 'a falta é humildade inadequada', mas mistura liberalidade e magnificência como se fossem objeto do trecho, e omite as ideias centrais: a pretensão, a ambição, a irascibilidade e a apatia, e os três meios-termos das relações sociais. Sem contexto nem autor.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a ideia geral de que o meio-termo é louvável e os extremos são censuráveis.",
+"Menciona corretamente que a cólera tem um meio-termo, a calma.",
+"Linguagem clara, objetiva e bem estruturada.",
+"Não é prejudicada pelas falhas pontuais do OCR."
+],
+"pontos_fracos": [
+"O resumo cita liberalidade e magnificência como assuntos do texto, mas elas aparecem apenas em comparação, o que gera imprecisão conceitual.",
+"Descreve 'a falta' como humildade inadequada, mas omite o excesso (pretensão) e o fato de o texto tratar de dois pares distintos: honra grande (orgulho) e honra pequena (ambição).",
+"Afirma que a ambição e a desambição devem ser evitadas, mas o texto diz que o meio-termo da ambição não tem nome e que as pessoas ora louvam um extremo, ora outro, nuance ignorada.",
+"Omite o vocabulário essencial da cólera (irascível, irascibilidade, apático, apatia) e os três meios-termos das relações sociais (verdade, afabilidade, divertimento).",
+"Não identifica o autor, a obra (Ética a Nicômaco) nem a doutrina do meio-termo, e o campo contextoExterno é 'Nenhum', o que reduz a utilidade.",
+"A intenção do autor é genérica ('provoca reflexão'), embora o trecho seja uma exposição sistemática e taxonômica das virtudes."
+],
+"score_final": 2
+}
+
+{
+
+"scores": {
+
+"fidelidade": 3,
+
+"coerencia": 3,
+
+"precisao": 2,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "O trecho é da Ética a Nicômaco (Aristóteles) e trata do meio-termo em honra, ambição, cólera e nas virtudes sociais (verdade, afabilidade, divertimento). A interpretação capta a ideia geral do meio-termo, mas confunde pontos: diz que 'a falta é humildade inadequada' como se fosse o meio-termo, aponta 'liberalidade e magnificência' como tema, e inclui o 'justo orgulho' de forma imprecisa. Omite os três meios-termos sociais, a questão dos nomes ausentes, obra, autor e contexto.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"Identifica corretamente a ideia central de que o meio-termo é louvável e os extremos são censuráveis.",
+
+"A ideia sobre a cólera e seu meio-termo (calma) corresponde ao texto.",
+
+"Linguagem clara e objetiva, sem grandes invenções."
+
+],
+
+"pontos_fracos": [
+
+"Resumo impreciso: afirma que o meio-termo é o justo orgulho e a falta é humildade inadequada, misturando as posições (meio-termo, excesso e falta) e tratando liberalidade e magnificência como assunto principal, quando aparecem apenas como comparação.",
+
+"Ideia principal 2 chama ambição e desambição de 'extremos a evitar', mas o texto diz que o meio-termo da honra, sem nome próprio, é também chamado ora de ambicioso, ora de desambicioso.",
+
+"Omite os três outros meios-termos (verdade, divertimento, afabilidade) e a observação de que muitos não têm nome.",
+
+"Não identifica a obra (Ética a Nicômaco) nem o autor (Aristóteles) e não dá contexto filosófico.",
+
+"Intenção do autor genérica ('provoca reflexão'), sem relação com o método aristotélico de definir virtudes como meio-termo entre vícios.",
+
+"Não considera que o texto é continuação de uma discussão anterior, o que limita a utilidade para o leitor."
+
+],
+
+"score_final": 2
+
+}
+---
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é de Aristóteles (Ética a Nicômaco, II) sobre a oposição entre os extremos e o meio-termo. A interpretação é fiel ao início do texto: três disposições (dois vícios e uma virtude) e a oposição entre elas. É clara e sem invenções, mas muito superficial: omite exemplos (coragem, temperança, liberalidade), o argumento de que o meio-termo parece excessivo ou deficiente conforme o extremo comparado, a maior oposição entre os extremos e as razões de o contrário do meio-termo variar. A intenção do autor é vaga.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resumo fiel à abertura do trecho: três disposições, dois vícios (excesso e carência) e uma virtude, o meio-termo.",
+"Não inventa informações e mantém linguagem clara e objetiva.",
+"Ideia de que a virtude é o meio-termo está correta e fundamentada no texto.",
+"Campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Omite os exemplos centrais (coragem, temperança, liberalidade) e os extremos correspondentes (temeridade, covardia, intemperança, insensibilidade, prodigalidade, avareza).",
+"Ignora o argumento de que o homem mediano parece excessivo ou deficiente conforme o extremo com que é comparado.",
+"Não menciona que os extremos são mais opostos entre si do que ao meio-termo, nem a analogia com grande, pequeno e médio.",
+"Não explica por que o contrário do meio-termo é às vezes a falta e às vezes o excesso, ponto final do trecho.",
+"Ideias principais redundantes (as duas primeiras dizem quase o mesmo) e intenção do autor genérica ('buscar um equilíbrio').",
+"Não identifica autor nem obra (Aristóteles, Ética a Nicômaco), usa 'o filósofo', deixa contexto externo como 'Nenhum' e mantém o textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":4,"coerencia":3,"precisao":3,"clareza":4,"completude":2,"utilidade":2},"justificativa":"O trecho é da Ética a Nicômaco (Aristóteles, oposição entre vícios e virtude). A interpretação reproduz fielmente a estrutura inicial (três disposições, dois vícios e um meio-termo), mas é redundante: a 1ª e a 2ª ideias principais dizem o mesmo. Omite exemplos (coragem, temperança, liberalidade), a lógica do 'maior/menor' e a razão de um extremo ser mais oposto. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Resumo fiel ao início do trecho: três espécies de disposições, dois vícios (excesso e carência) e uma virtude, o meio-termo.","Linguagem clara e objetiva, sem inventar conteúdo.","Não propaga o ruído do OCR (trechos ilegíveis) para a interpretação."],"pontos_fracos":["A 1ª e a 2ª ideias principais são redundantes: ambas afirmam que extremos e meio-termo são opostos, sem acrescentar nada.","Omite o argumento central: os extremos são mais opostos entre si do que ao meio-termo, e cada extremo faz o intermediário parecer o extremo contrário (corajoso visto como temerário ou covarde).","Ignora os exemplos (coragem, temperança, liberalidade) e a analogia do maior, do menor e do médio, essenciais para entender o texto.","Não explica que o contrário mais oposto do meio-termo varia (covardia para a coragem, intemperança para a temperança).","Intenção do autor vaga e circular ('busca encontrar um equilíbrio'); chama Aristóteles de 'o filósofo' sem identificar autor ou obra, e 'contextoExterno' ficou como 'Nenhum'."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 3,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é da Ética a Nicômaco (Livro II, Aristóteles), sobre a oposição entre os extremos e o meio-termo. A interpretação reproduz fielmente a primeira frase (três disposições: dois vícios e uma virtude), mas é quase tautológica: a primeira e a segunda ideias são redundantes. Omite os exemplos (coragem, temperança, liberalidade), o argumento de que o meio-termo parece excessivo ou deficiente conforme o extremo comparado e a tese de que ora a falta, ora o excesso, é mais contrário. Não identifica autor nem obra.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Reproduz com fidelidade a estrutura inicial: duas disposições viciosas (excesso e carência) e uma virtude (meio-termo).",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar informações externas.",
+"Registra corretamente que a virtude é o meio-termo e que ele se opõe aos extremos."
+],
+"pontos_fracos": [
+"Não identifica Aristóteles nem a Ética a Nicômaco, apesar das pistas (paginação '1109 a', doutrina do meio-termo).",
+"As ideias principais são redundantes: a primeira e a segunda dizem praticamente a mesma coisa.",
+"Omite os exemplos centrais (corajoso, temerário e covarde; temperante, voluptuoso e insensível; liberal, pródigo e avaro).",
+"Não explica o argumento de que o homem intermediário parece excessivo diante do deficiente e deficiente diante do excessivo, nem a analogia com grande, pequeno e médio.",
+"Ignora a segunda metade do trecho: a oposição máxima ocorre entre os extremos, e o contrário mais forte do meio-termo varia entre falta e excesso, com os dois motivos para isso.",
+"A intenção do autor é vaga ('buscar equilíbrio') e não há contexto filosófico nem sinalização do ruído do OCR."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O texto é de Aristóteles (Ética a Nicômaco, II, 8, 1108b-1109a), sobre a oposição entre os extremos e o meio-termo. A interpretação é fiel ao início do trecho e clara, mas superficial e redundante: as duas primeiras ideias principais repetem o mesmo conteúdo. Omite o núcleo do argumento: o meio-termo parece excessivo ou deficiente conforme o extremo comparado, os exemplos (coragem, temperança, liberalidade), a maior oposição entre os extremos e a semelhança de alguns extremos com o meio-termo. Sem autor nem contexto.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resume corretamente a abertura: três disposições, dois vícios (excesso e carência) e uma virtude, o meio-termo.",
+"Registra corretamente que a virtude é o meio-termo e que as disposições se opõem entre si.",
+"Linguagem clara e objetiva, sem invenções.",
+"Não é prejudicada pelos trechos corrompidos do OCR."
+],
+"pontos_fracos": [
+"As ideias principais são redundantes: 'extremos opostos ao meio-termo' e 'meio-termo contrário aos extremos' dizem quase o mesmo.",
+"Omite a tese central de que o homem corajoso parece temerário ao covarde e covarde ao temerário, e a ideia de que um extremo empurra o intermediário para o outro.",
+"Ignora os exemplos (coragem, temperança, liberalidade) e a comparação com grande, pequeno e médio.",
+"Não cobre a distinção entre o extremo mais contrário ao meio-termo (covardia, intemperança) e as razões dessa assimetria.",
+"A intenção do autor é vaga ('sugerindo que busca um equilíbrio'), embora o texto seja uma análise lógica das oposições entre disposições.",
+"Chama o autor de 'filósofo' sem identificá-lo e não indica a obra nem o contexto (contextoExterno 'Nenhum')."
+],
+"score_final": 3
+}
+
+{
+
+"scores": {
+
+"fidelidade": 4,
+
+"coerencia": 3,
+
+"precisao": 3,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "O resumo reproduz corretamente a abertura do trecho (Ética a Nicômaco, Aristóteles): três disposições, dois vícios e uma virtude, o meio-termo. Porém a interpretação para aí e omite o núcleo do argumento: o meio-termo parece excessivo ou deficiente conforme o extremo comparado, os extremos são os mais opostos entre si e o contrário do meio-termo varia (covardia, intemperança). As ideias principais são redundantes e não há obra, autor, tradução ou contexto.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"O resumo corresponde fielmente ao início do texto e não inventa informações.",
+
+"Linguagem clara e objetiva.",
+
+"Identifica corretamente a tese de que a virtude é o meio-termo entre vícios de excesso e de carência."
+
+],
+
+"pontos_fracos": [
+
+"Não identifica a obra (Ética a Nicômaco) nem o autor (Aristóteles), usando apenas 'o filósofo'.",
+
+"Omite os exemplos (coragem, temperança, liberalidade) e as relações entre eles, como o corajoso parecer temerário ao covarde e vice-versa.",
+
+"Ignora a discussão sobre qual extremo é mais contrário ao meio-termo, que varia conforme o caso, parte central do trecho.",
+
+"Ideias principais 1 e 2 são redundantes entre si, e a 3 repete o resumo.",
+
+"Tema e intenção do autor genéricos ('busca encontrar um equilíbrio'), sem explicar a doutrina do meio-termo.",
+
+"Não oferece contexto filosófico nem referências, limitando a utilidade para o leitor."
+
+],
+
+"score_final": 3
+
+}
+----
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é de Aristóteles (Ética a Nicômaco, III) sobre o voluntário e o involuntário. O texto trata a ignorância das circunstâncias como causa de ação involuntária e define o voluntário como aquilo cujo princípio está no agente que conhece as circunstâncias. A interpretação desvia o foco para 'reflexão e conhecimento', tema ausente do texto, e inventa a ideia de 'ignorância voluntária'. Omite o conceito central e os exemplos. Clareza boa, mas a utilidade é baixa.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Reconhece que a ignorância e a relação com a ação são centrais no trecho.",
+"Linguagem clara e campos do JSON bem estruturados, apesar do ruído do OCR.",
+"A citação de 'ignorar o agente' no resumo tem base no texto."
+],
+"pontos_fracos": [
+"Não menciona o conceito central: ações voluntárias e involuntárias.",
+"O tema 'importância da reflexão para evitar a ignorância' não aparece no texto e é uma atribuição sem fundamento.",
+"A ideia 'a ignorância pode ser voluntária' não consta no trecho, que fala de ações involuntárias por ignorância.",
+"Ideia 'a reflexão é necessária para evitar a ignorância' é inventada e não fundamentada.",
+"Resumo destaca 'desconhecer-se a si mesmo' como se fosse a tese, quando o texto o usa para dizer que o agente não pode ser ignorado.",
+"Omite exemplos (catapulta, Mérope, poção, pugilato) e a definição de voluntário como princípio motor no agente com conhecimento das circunstâncias.",
+"Ignora a discussão sobre atos movidos por cólera e apetite, que também não são involuntários.",
+"Chama o autor de 'narrador', não identifica Aristóteles nem a obra e deixa contexto externo como 'Nenhum'; mantém textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 2
+}
+
+{"scores":{"fidelidade":2,"coerencia":2,"precisao":2,"clareza":4,"completude":1,"utilidade":2},"justificativa":"O trecho é da Ética a Nicômaco (Aristóteles, o voluntário e o involuntário). A interpretação erra o eixo: trata o tema como reflexão para evitar a ignorância, quando o texto define o ato voluntário e o involuntário. A ideia 'ignorância voluntária' não aparece, e 'reflexão necessária' é invenção. Omite exemplos e a definição central. Erros do OCR não foram penalizados.","veredito_final":"Reprovado","pontos_fortes":["Linguagem clara e objetiva.","Identifica a ignorância e a relação com a ação como assuntos presentes no trecho.","Não propaga o ruído do OCR para a interpretação."],"pontos_fracos":["Tema equivocado: o texto trata de voluntário e involuntário na ação, não da importância da reflexão para evitar a ignorância.","A ideia 'a reflexão é necessária para evitar a ignorância' não tem fundamento no texto, sendo informação inventada.","'A ignorância pode ser involuntária ou voluntária' é impreciso: o texto distingue ignorar as circunstâncias (involuntário) de agir com conhecimento delas (voluntário).","Omite a definição central: o voluntário é o ato cujo princípio motor está no agente que conhece as circunstâncias particulares.","Ignora a discussão sobre atos praticados por cólera ou apetite, que não são involuntários, e os exemplos (Mérope, catapulta, poção, pugilato).","Chama o autor de 'narrador', não identifica Aristóteles nem a Ética a Nicômaco, e 'contextoExterno' ficou como 'Nenhum'."],"score_final":2}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 2
+},
+"justificativa": "O trecho é da Ética a Nicômaco (Livro III, Aristóteles), sobre ato voluntário e involuntário. A interpretação erra o eixo: trata o tema como 'reflexão para evitar a ignorância', quando o texto define o voluntário (princípio motor no agente que conhece as circunstâncias) e discute se atos movidos por cólera e apetite são involuntários. A ideia 'ignorância pode ser voluntária' não está no trecho. Omite exemplos (Esquilo, Mérope, catapulta) e o argumento sobre animais e crianças. Não identifica autor nem obra.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem estruturada em JSON.",
+"Capta que o trecho trata da ignorância e de sua relação com a ação, e menciona a ideia de desconhecer o agente.",
+"Não inventa contexto externo e declara 'Nenhum' de forma honesta."
+],
+"pontos_fracos": [
+"Não identifica o tema central: a distinção entre ato voluntário e involuntário, e a definição de voluntário como aquilo cujo princípio motor está no agente que conhece as circunstâncias.",
+"O tema ('importância da reflexão e do conhecimento para evitar a ignorância') é uma moral genérica que não está no texto, o que compromete a fidelidade.",
+"As ideias 'a ignorância pode ser voluntária' e 'a reflexão é necessária para evitar a ignorância' não têm base no trecho; a terceira ('a ação é influenciada pela ignorância') é vaga.",
+"Omite a discussão sobre cólera e apetite não tornarem um ato involuntário, com os argumentos sobre animais, crianças e a absurdidade de separar atos nobres e vis.",
+"Ignora os exemplos (Esquilo e os mistérios, a catapulta, Mérope, a poção, o pugilato) e a ideia de que o ato involuntário por ignorância causa sofrimento e arrependimento.",
+"Chama o autor de 'narrador', não identifica Aristóteles nem a Ética a Nicômaco, e não sinaliza o ruído do OCR."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 2,
+"coerencia": 2,
+"precisao": 2,
+"clareza": 4,
+"completude": 1,
+"utilidade": 2
+},
+"justificativa": "O texto é de Aristóteles (Ética a Nicômaco, III, 1, 1111a), sobre o voluntário e o involuntário. A interpretação o reduz a uma reflexão genérica sobre 'ignorância', o que desvia do tema real. A ideia 'a ignorância pode ser voluntária' não aparece no trecho, e 'a reflexão é necessária para evitar a ignorância' não tem fundamento. Omite a definição de voluntário, os exemplos (Mérope, catapulta, poção), o caso da cólera e do apetite. Sem autor nem contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem estruturada.",
+"Capta que a ignorância das circunstâncias da ação é um dos assuntos tratados.",
+"Reconhece corretamente a ideia de ignorar o que se está fazendo, mencionada no início do trecho.",
+"Não é prejudicada pelos trechos corrompidos do OCR."
+],
+"pontos_fracos": [
+"Erra o tema central: o trecho trata do voluntário e do involuntário na ação, não da importância da reflexão para evitar a ignorância.",
+"Inventa ideias sem fundamento: 'a ignorância pode ser voluntária' e 'a reflexão é necessária para evitar a ignorância' não aparecem no texto.",
+"Omite a definição central de voluntário (princípio motor no próprio agente, com conhecimento das circunstâncias) e a ideia de que o forçado ou o ignorante é involuntário.",
+"Ignora os exemplos (Mérope, a catapulta, a poção, o pugilato) e a referência a Ésquilo.",
+"Não aborda a discussão sobre atos praticados por cólera e apetite, nem o argumento sobre animais e crianças.",
+"Chama o autor de 'narrador', sem identificá-lo nem indicar a obra, e o contextoExterno é 'Nenhum'."
+],
+"score_final": 2
+}
+
+{
+
+"scores": {
+
+"fidelidade": 2,
+
+"coerencia": 2,
+
+"precisao": 2,
+
+"clareza": 4,
+
+"completude": 1,
+
+"utilidade": 1
+
+},
+
+"justificativa": "O trecho é da Ética a Nicômaco (Aristóteles) e trata do voluntário e do involuntário: ações forçadas ou por ignorância são involuntárias, e o voluntário tem o princípio motor no agente que conhece as circunstâncias. A interpretação ignora isso, trata o texto como reflexão sobre 'evitar a ignorância' e inventa ideias ('a reflexão é necessária', 'ignorância voluntária'). Usa 'narrador', não identifica obra nem autor e omite os exemplos e a discussão sobre cólera e apetite.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"Linguagem clara, objetiva e fácil de entender.",
+
+"Percebe corretamente que o ignorar o agente e o ignorar o que se faz aparecem no texto e que a ignorância se relaciona à ação.",
+
+"Estrutura do JSON completa e campos coerentes entre si."
+
+],
+
+"pontos_fracos": [
+
+"Não identifica a obra (Ética a Nicômaco) nem o autor (Aristóteles), e chama o autor de 'narrador', termo inadequado a um tratado filosófico.",
+
+"Desvia o foco: o tema real é a distinção entre ato voluntário e involuntário, não 'a importância da reflexão para evitar a ignorância'.",
+
+"Ideia principal 'a reflexão é necessária para evitar a ignorância' não aparece no texto (extrapolação), e 'ignorância voluntária' contradiz a tese de que ações por ignorância são involuntárias.",
+
+"Omite os exemplos (Esquilo, Mérope, catapulta, poção, pugilato), a definição de voluntário e a discussão sobre cólera, apetite, animais e crianças.",
+
+"Intenção do autor genérica ('provoca reflexão'), sem relacionar ao argumento sobre responsabilidade moral.",
+
+"Não oferece contexto histórico-filosófico nem referências, limitando a utilidade para o leitor."
+
+],
+
+"score_final": 2
+
+}
+-----
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é a seção de resultados de um artigo científico sobre extração de palavras-chave. A interpretação capta a ideia central: a abordagem proposta supera métodos tradicionais. É fiel e clara, sem invenções. Porém é superficial: omite o critério de avaliação (proximidade com as palavras-chave do autor), a métrica de similaridade, os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF) e o segundo experimento com sinônimos. O papel do WordNet está impreciso.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a conclusão central: a abordagem proposta tem desempenho melhor que as tradicionais.",
+"Não inventa informações e mantém linguagem clara e objetiva.",
+"Reconhece o uso do WordNet, presente no texto.",
+"Campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Omite o critério de avaliação: quanto mais próximas das palavras-chave do autor, melhor o desempenho.",
+"Não cita os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF) nem a razão de similaridade média.",
+"Ignora a estrutura em dois experimentos e o motivo do segundo: métodos tradicionais usam frequência e coocorrência e não consideram sinônimos.",
+"A ideia sobre o WordNet é imprecisa: ele serve para obter sinônimos das palavras-chave no Experimento 2, não para a abordagem em geral.",
+"A terceira ideia principal repete a primeira, e a intenção do autor ('provoca comparação') é genérica e pouco adequada a um texto científico.",
+"Não contextualiza o tipo de texto (artigo científico, seção de resultados), deixa contexto externo como 'Nenhum' e mantém o textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":3,"coerencia":3,"precisao":3,"clareza":4,"completude":2,"utilidade":2},"justificativa":"O trecho descreve os experimentos de um método de extração de palavras-chave, comparado a TextRank, Rake, Gensim, Yake e TF-IDF. A interpretação capta que a abordagem supera as tradicionais, mas é genérica e redundante: a 1ª e a 3ª ideias repetem a mesma conclusão. Omite os dois experimentos e a razão do uso do WordNet (sinônimos). Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Linguagem clara, objetiva e em português acessível.","Identifica corretamente a conclusão central: a abordagem proposta tem desempenho melhor que as tradicionais.","Menciona o uso do WordNet, presente no texto, sem inventar conteúdo.","Não propaga o ruído do OCR para a interpretação."],"pontos_fracos":["A 1ª e a 3ª ideias principais são redundantes, repetindo a mesma conclusão.","Omite o critério de avaliação: quanto mais próximas as palavras extraídas das atribuídas pelo autor, melhor o desempenho (similaridade).","Não distingue os dois experimentos: o primeiro compara com as palavras-chave do autor, o segundo inclui sinônimos via WordNet.","Descreve o WordNet de forma vaga ('descobrir relações'), sem explicar que ele serve para tratar sinônimos, que as abordagens tradicionais ignoram por se basearem em frequência e coocorrência.","Não cita os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF); tema e intenção do autor são genéricos e 'contextoExterno' ficou como 'Nenhum'."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é de um artigo sobre extração de palavras-chave, com resultados experimentais comparados a TextRank, Rake, Gensim, Yake e TF-IDF. A interpretação capta a ideia geral (abordagem proposta supera as tradicionais) e o uso do WordNet, sem inventar conteúdo. Porém é superficial: omite a métrica (similaridade com as palavras-chave do autor), os dois experimentos e o motivo dos sinônimos. As ideias 1 e 3 são redundantes, o resumo é vago e o 'narrador' tem sinalização fraca. O ruído do OCR não explica as omissões.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente a conclusão central: a abordagem proposta tem desempenho superior ao das tradicionais.",
+"Menciona o uso do WordNet, ponto relevante do segundo experimento.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar contexto externo.",
+"Declara 'Nenhum' em contexto externo de forma honesta."
+],
+"pontos_fracos": [
+"As ideias principais 1 e 3 são redundantes: ambas dizem que a abordagem é melhor que as tradicionais.",
+"Não explica o critério de avaliação: quanto mais próximas as palavras extraídas das atribuídas pelo autor, melhor o desempenho (taxa de similaridade).",
+"Omite a estrutura dos dois experimentos: o primeiro compara com as palavras-chave do autor e o segundo inclui sinônimos via WordNet.",
+"Não explica por que os sinônimos importam: os métodos tradicionais usam frequência e coocorrência e ignoram sinônimos.",
+"Não cita os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF) nem a análise individual e média por documento.",
+"A intenção do autor ('provoca comparação') é genérica; o texto é expositivo e avaliativo. Também não há tradução (texto em inglês para leitor lusófono) nem contexto de PLN, nem alerta sobre o ruído do OCR."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é a seção de resultados experimentais de um artigo sobre extração de palavras-chave. A interpretação é fiel no essencial: a abordagem proposta supera as tradicionais. Porém, é superficial e imprecisa: 'provoca comparação' descreve mal a intenção, e atribui ao WordNet a função de descobrir relações entre palavras sem explicar seu papel no Experimento 2 (sinônimos). Omite a métrica (similaridade com palavras-chave do autor), os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF), os dois experimentos e o limite das abordagens tradicionais (frequência e coocorrência). Sem tradução do inglês.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a conclusão central: a abordagem proposta tem desempenho superior às tradicionais.",
+"Reconhece o uso do WordNet no experimento.",
+"Linguagem clara, objetiva e sem invenções graves.",
+"Não é prejudicada pelos erros de OCR, que não alteram o sentido geral."
+],
+"pontos_fracos": [
+"Não explica a métrica de avaliação: quanto mais próximas as palavras extraídas das atribuídas pelo autor, melhor o desempenho.",
+"Omite os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF) e a estrutura em dois experimentos.",
+"Descreve o WordNet de forma genérica, sem dizer que ele fornece sinônimos para o Experimento 2, nem por que isso é necessário (métodos tradicionais usam frequência e coocorrência).",
+"A segunda e a terceira ideias principais repetem a primeira, sem acrescentar informação.",
+"A intenção do autor ('provoca comparação') é vaga e não reflete o objetivo de validar a abordagem proposta.",
+"O texto está em inglês e não há tradução nem contexto (contextoExterno 'Nenhum'), o que reduz a utilidade para o leitor."
+],
+"score_final": 3
+}
+
+{
+
+"scores": {
+
+"fidelidade": 4,
+
+"coerencia": 4,
+
+"precisao": 3,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "A interpretação é fiel ao trecho: identifica corretamente que se trata de resultados experimentais comparando a abordagem proposta com métodos tradicionais de extração de keywords, e o uso do WordNet. Porém, é rasa: omite os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF), a métrica de similaridade com as palavras-chave do autor, os dois experimentos e o motivo do uso de sinônimos. A ideia 1 e a 3 são redundantes, e não há tradução nem contexto.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"Resumo, tema e ideias principais correspondem ao conteúdo do texto, sem informações inventadas.",
+
+"Identifica corretamente que a abordagem proposta supera as tradicionais e que o WordNet é utilizado.",
+
+"Linguagem clara, objetiva e coerente entre os campos."
+
+],
+
+"pontos_fracos": [
+
+"Omite os métodos comparados (TextRank, Rake, Gensim, Yake, TF-IDF) e o critério de avaliação (proximidade com as palavras-chave do autor).",
+
+"Não distingue os dois experimentos, nem explica que o WordNet serve para considerar sinônimos que os métodos tradicionais, baseados em frequência e coocorrência, não capturam.",
+
+"Ideias principais 1 e 3 são redundantes, e a ideia 2 descreve o WordNet de forma imprecisa, sem relacioná-lo ao segundo experimento.",
+
+"Intenção do autor ('provoca comparação') é pouco adequada a um artigo científico, cujo objetivo é demonstrar a eficácia da abordagem proposta.",
+
+"Não fornece tradução nem contexto, embora o texto esteja em inglês."
+
+],
+
+"score_final": 2
+
+}
+
+----
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 3
+},
+"justificativa": "O trecho é o referencial teórico de um artigo sobre IA e PLN, que abrange também aprendizado de máquina, redes neurais, agentes, sistemas de recomendação e tradução automática. A interpretação é clara e coerente, e o resumo corresponde ao início do texto. Porém concentra tudo na PLN: a ideia de que ela 'revoluciona' a interação humano-máquina e a intenção de descrever o 'impacto na sociedade e na economia' são extrapolações. Omite desafios (ambiguidade, viés), redes neurais e a aplicação à pesquisa textual e literária.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente a PLN e suas aplicações (análise de sentimentos, sumarização, chatbots) como foco do início do trecho.",
+"Reconhece o uso em áreas como setor financeiro e gestão, bem como sistemas de recomendação e automação, presentes no texto.",
+"Linguagem clara, objetiva e campos do JSON bem estruturados, apesar do ruído do OCR.",
+"Não inventa informações centrais e as ideias são coerentes entre si."
+],
+"pontos_fracos": [
+"Atribui à PLN o que o texto diz sobre IA em geral (recomendação, automação, finanças), reduzindo o escopo do trecho.",
+"Omite os desafios apontados: ambiguidade linguística, falta de recursos para línguas menos comuns e viés dos dados.",
+"Ignora redes neurais profundas, aprendizado por reforço e a aplicação de IA à pesquisa textual e à análise de fontes literárias.",
+"A expressão 'revolucionando' e a intenção do autor ('impacto na sociedade e na economia') não têm fundamento explícito; o trecho é um referencial teórico.",
+"Não menciona as referências citadas (Kalluta; Pelau, Dabija e Ene) nem a tradução automática como exemplo.",
+"Não identifica o tipo de texto (artigo acadêmico, referencial teórico), deixa contexto externo como 'Nenhum' e mantém o textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":3,"coerencia":3,"precisao":3,"clareza":4,"completude":2,"utilidade":2},"justificativa":"O trecho é um referencial teórico sobre IA, com NLP como um dos eixos, além de redes neurais, aprendizado de máquina, sistemas de recomendação e tradução automática. A interpretação reduz tudo à NLP e atribui a ela feitos de outras áreas (recomendação, automação financeira). Omite os desafios (ambiguidade, línguas pouco comuns, viés) e as citações. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Linguagem clara, objetiva e acessível em português.","Identifica corretamente a NLP como foco inicial e cita aplicações presentes no texto (análise de sentimentos, sumarização, chatbots).","Não propaga o ruído do OCR nem traz trechos ilegíveis para a interpretação.","Menciona recomendação e automação em áreas como a financeira, que de fato aparecem no trecho."],"pontos_fracos":["Generaliza em excesso: o texto trata de IA de modo amplo (redes neurais, aprendizado por reforço, visão computacional, sistemas especialistas), e a interpretação atribui tudo à NLP.","A 2ª e a 3ª ideias principais são imprecisas: recomendação e automação financeira são apresentadas no texto como aplicações da IA em geral, não da NLP.","A 1ª ideia ('revolucionando a forma como as pessoas interagem com as máquinas') é exagero que não aparece no texto, que diz apenas que a IA ajuda humanos e máquinas a interagirem.","Omite os desafios da NLP (ambiguidade linguística, falta de recursos para línguas menos comuns, viés dos dados), parte relevante do argumento.","Ignora as redes neurais profundas, a tradução automática e as referências a autores (Kalluta, Pelau, Dabija e Ene), e deixa 'contextoExterno' como 'Nenhum', embora o texto seja um referencial teórico."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é o referencial teórico de um artigo sobre IA e PLN, com desafios, redes neurais, aprendizado por reforço e tradução automática. A interpretação capta aplicações e automação, sem inventar conteúdo. Porém, o foco é impreciso: o texto é uma visão geral de IA, não só de PLN, e a ideia 'revolucionando a interação' é extrapolação. Omite desafios (ambiguidade, idiomas raros, viés), redes neurais, aprendizado por reforço e a aplicação a fontes literárias. Sem tradução nem citações (Kalluta, Pelau et al.).",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Identifica corretamente as aplicações de PLN citadas: análise de sentimentos, sumarização e chatbots.",
+"Registra o uso da automação em áreas como finanças e gestão, e os sistemas de recomendação.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar contexto externo.",
+"Declara 'Nenhum' em contexto externo de forma honesta."
+],
+"pontos_fracos": [
+"Reduz o texto a PLN, quando ele trata de IA em geral (redes neurais profundas, aprendizado por reforço, sistemas especialistas, visão computacional, medicina).",
+"Omite os desafios do PLN apontados no texto: ambiguidade linguística, falta de recursos para idiomas menos comuns e viés de dados.",
+"A ideia 'NLP está revolucionando a forma como as pessoas interagem com as máquinas' extrapola o texto, que diz apenas que a IA ajuda humanos e máquinas a interagirem.",
+"Ignora o ponto de maior relevância para o artigo: a integração de IA à análise de fontes literárias e textuais, que acelera o trabalho dos pesquisadores.",
+"Não cita as referências (Kalluta; Pelau, Dabija e Ene) nem a tradução automática, e o resumo é genérico.",
+"Não oferece tradução do texto em inglês para o leitor lusófono nem sinaliza o ruído do OCR e o corte final do trecho."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 3,
+"coerencia": 3,
+"precisao": 2,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é o referencial teórico de um artigo sobre IA e PLN aplicados à pesquisa textual e literária. A interpretação é clara e não inventa fatos graves, mas reduz o trecho à 'NLP' como protagonista, quando ele trata de IA em geral (redes neurais profundas, agentes, aprendizado por reforço, sistemas de recomendação, tradução automática). Omite os desafios do PLN (ambiguidade, línguas com poucos recursos, viés de dados) e a aplicação à análise de fontes literárias. Atribui ao PLN impactos que o texto vincula à IA. Sem tradução nem contexto.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Linguagem clara, objetiva e bem estruturada.",
+"Identifica corretamente aplicações do PLN citadas no texto (análise de sentimentos, sumarização, chatbots).",
+"Menciona sistemas de recomendação e automação em áreas como finanças e gestão, presentes no trecho.",
+"Não é prejudicada pelos trechos corrompidos do OCR."
+],
+"pontos_fracos": [
+"Reduz o tema ao PLN, enquanto o trecho aborda IA de forma ampla (redes neurais profundas, aprendizado por reforço, agentes, visão computacional, sistemas especialistas).",
+"Omite os desafios do PLN: ambiguidade linguística, falta de recursos para línguas menos comuns e viés dos dados de treinamento.",
+"Ignora a ligação com a pesquisa textual e a análise de fontes literárias, relevante para um app de interpretação literária.",
+"A primeira ideia principal ('a NLP está revolucionando a forma como as pessoas interagem com as máquinas') extrapola o texto, que diz apenas que a IA ajuda humanos e máquinas a interagir.",
+"A segunda e a terceira ideias principais são redundantes e atribuem ao PLN o que o texto atribui a sistemas de recomendação e automação.",
+"A intenção do autor ('impacto na sociedade e na economia') é imprecisa: o trecho funciona como referencial teórico de um estudo sobre pesquisa textual.",
+"Não traduz nem contextualiza o texto em inglês, não menciona os autores citados (Kalluta; Pelau, Dabija, Ene) e o contextoExterno é 'Nenhum'."
+],
+"score_final": 2
+}
+
+{
+
+"scores": {
+
+"fidelidade": 2,
+
+"coerencia": 3,
+
+"precisao": 2,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "A interpretação enquadra tudo como 'NLP' e atribui ao texto afirmações que ele não faz, como NLP 'revolucionando' a interação humano-máquina e criando sistemas de recomendação. O texto trata de IA em geral (redes neurais, aprendizado por reforço, sistemas de recomendação, tradução automática) e menciona desafios da NLP (ambiguidade, línguas pouco comuns, viés), omitidos aqui. A linguagem é clara, mas faltam tradução e contexto.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"Linguagem clara, objetiva e fácil de entender.",
+
+"Identifica corretamente a NLP como foco inicial do texto e cita aplicações reais (análise de sentimento, resumo, chatbots).",
+
+"Estrutura do JSON completa e ideias principais coerentes entre si."
+
+],
+
+"pontos_fracos": [
+
+"Restringe o texto à NLP, quando ele aborda IA de forma ampla (redes neurais profundas, aprendizado por reforço, medicina, tradução automática).",
+
+"Atribui à NLP o uso em sistemas de recomendação e automação financeira, que o texto relaciona à IA moderna em geral (imprecisão).",
+
+"Omite os desafios da NLP (ambiguidade linguística, línguas menos comuns, viés nos dados), parte central do trecho.",
+
+"Intenção do autor genérica e sem fundamento claro ('impacto na sociedade e na economia'); o texto é um referencial teórico de pesquisa.",
+
+"Ideia 'revolucionando a forma como as pessoas interagem com as máquinas' não está no texto (extrapolação).",
+
+"Não fornece tradução nem contexto, embora o texto esteja em inglês, e ignora as citações a Kalluta e Pelau, Dabija e Ene."
+
+],
+
+"score_final": 2
+
+}
+
+
+----
+{
+"scores": {
+"fidelidade": 5,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 5,
+"completude": 3,
+"utilidade": 4
+},
+"justificativa": "O trecho trata das limitações da IA na tradução literária, sobretudo quanto ao contexto cultural. A interpretação é fiel, coerente e clara, e o tema e a intenção correspondem ao texto, sem invenções. Falta completude: omite o uso da IA em pesquisa filológica, a necessidade de aprendizado contínuo, os exemplos (poesia, epígrafes, Yu, Tropismos) e o risco de reações negativas do leitor. A ideia 'o contexto cultural é fundamental' é correta, mas redundante com as demais.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente o tema central: a limitação da IA em captar o contexto cultural na tradução literária.",
+"Resumo fiel ao texto, sem informações inventadas ou extrapolações.",
+"Intenção do autor adequada e fundamentada no tom crítico do trecho.",
+"Linguagem clara e objetiva, com campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Omite o uso da IA em pesquisa filológica e tradução automática de grandes volumes, que abre o trecho.",
+"Não menciona os exemplos de maior dificuldade (poesia e epígrafes) nem a obra citada (Tropismos, de Nathalie Sarraute).",
+"Ignora o argumento de Yu sobre referentes culturais e a consequência de reações negativas do leitor.",
+"Ideias principais redundantes: a primeira e a terceira dizem quase o mesmo.",
+"Não identifica o tipo de texto (artigo acadêmico), deixa contexto externo como 'Nenhum' e mantém o textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 4
+}
+
+{"scores":{"fidelidade":4,"coerencia":4,"precisao":4,"clareza":4,"completude":3,"utilidade":3},"justificativa":"O trecho trata das limitações da IA na tradução literária, sobretudo quanto ao contexto cultural. A interpretação capta esse núcleo com fidelidade e sem inventar conteúdo, mas é redundante (1ª e 3ª ideias) e omite poesia, epígrafes, exemplos (Yu, Sarouth) e a distinção entre referentes culturais. Mantém 'Al' do OCR em vez de 'IA'. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Resumo fiel à tese central: a IA tem limitações na tradução literária por não captar o contexto cultural.","Tema e intenção do autor condizentes com o trecho, sem informações inventadas.","Linguagem clara, objetiva e acessível em português.","Não propaga o ruído do OCR para a interpretação."],"pontos_fracos":["A 1ª e a 3ª ideias principais são redundantes, repetindo que a falta de contexto cultural prejudica a tradução.","Omite que a dificuldade é maior em poesia e epígrafes, onde metáforas, nuances linguísticas e referências culturais são mais frequentes.","Ignora os exemplos e referências do texto (Yu sobre o contexto cultural, o romance 'Tropismos' de Nathalie Sarraute) e a distinção entre referentes culturais universais e específicos.","Mantém 'Al' (erro do OCR) em vez de 'IA' no resumo e não menciona o uso da IA em pesquisa filológica nem a necessidade de aprendizado de máquina contínuo.","Campo 'contextoExterno' ficou como 'Nenhum', embora o texto permita contextualizar a discussão sobre tradução automática e estudos filológicos."],"score_final":4}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 4,
+"completude": 3,
+"utilidade": 3
+},
+"justificativa": "O trecho é de um artigo sobre IA e tradução literária, com foco nas limitações culturais. A interpretação capta bem o eixo central: a IA tem dificuldade com contexto cultural e isso distorce a tradução literária. Tema, resumo e ideias são coerentes e fiéis, sem invenções. Porém, é genérica: omite poesia e epígrafes, as citações (Yu), o exemplo de Natalie Sarraute (Tropismos) e as reações negativas do leitor. Não traduz nem sinaliza o ruído do OCR.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente o eixo central: limitações da IA com contexto cultural e seu efeito na tradução literária.",
+"Resumo, tema e ideias principais são coerentes entre si e compatíveis com o texto.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar contexto externo.",
+"Declara 'Nenhum' em contexto externo de forma honesta."
+],
+"pontos_fracos": [
+"As ideias principais 1 e 3 são parcialmente redundantes e genéricas.",
+"Omite que o problema é mais grave em poesia e epígrafes, onde metáforas, nuances e referências culturais são mais frequentes.",
+"Não menciona o exemplo da obra de Natalie Sarraute (Tropismos) nem a referência a Yu sobre referentes culturais.",
+"Ignora o ponto de que ferramentas de IA são úteis para pesquisa linguística e tradução rápida, e que exigem cautela na tradução literária.",
+"Não menciona que a distorção pode gerar reações negativas no leitor.",
+"Não oferece tradução do texto em inglês para o leitor lusófono nem sinaliza o ruído do OCR e o corte final do trecho."
+],
+"score_final": 4
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 5,
+"precisao": 4,
+"clareza": 4,
+"completude": 3,
+"utilidade": 3
+},
+"justificativa": "O texto discute as limitações da IA na tradução literária, em especial quanto ao contexto cultural. A interpretação é fiel, coerente e clara: capta a ideia central de que a IA falha em reconhecer nuances culturais e que isso distorce o sentido. Porém, é genérica e omite pontos relevantes: poesia e epígrafes como casos críticos, a necessidade de aprendizado contínuo, o conceito de referente cultural (Yu), o exemplo de Nathalie Sarraute e a utilidade da IA na pesquisa filológica. Sem tradução nem contexto.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente o núcleo do trecho: limitações da IA na tradução literária por falta de compreensão do contexto cultural.",
+"Ideias principais consistentes com o texto e sem invenções.",
+"Resumo e tema coerentes entre si e bem alinhados à argumentação.",
+"Linguagem clara e objetiva, sem prejuízo causado pelos trechos corrompidos do OCR."
+],
+"pontos_fracos": [
+"Omite que o problema é mais grave na tradução de poesia e epígrafes, onde há mais metáforas, nuances e referências culturais.",
+"Ignora o reconhecimento do valor da IA para a pesquisa linguística e a tradução rápida, e a ressalva de que seu uso na tradução literária exige cautela.",
+"Não menciona o conceito de referente cultural (Yu) nem o exemplo de 'Tropismos', de Nathalie Sarraute, que ilustram o argumento.",
+"A primeira e a terceira ideias principais são parcialmente redundantes e genéricas.",
+"A intenção do autor ('provoca reflexão') é vaga, embora o trecho seja argumentativo e crítico.",
+"Não traduz nem contextualiza o texto em inglês, e o contextoExterno é 'Nenhum', o que reduz a utilidade para o leitor."
+],
+"score_final": 4
+}
+
+{
+
+"scores": {
+
+"fidelidade": 4,
+
+"coerencia": 5,
+
+"precisao": 3,
+
+"clareza": 5,
+
+"completude": 3,
+
+"utilidade": 3
+
+},
+
+"justificativa": "A interpretação capta fielmente a tese central do trecho (limitação da IA em reconhecer contexto cultural na tradução literária) sem inventar informações, e é clara e coerente. Porém, mantém 'Al' sem corrigir para 'AI' (erro de OCR), omite a distinção entre referentes culturais universais e específicos, os exemplos de poesia e epígrafes, a citação de Yu e o romance Tropismos, além de não oferecer tradução nem contexto.","veredito_final": "Aprovado",
+
+"pontos_fortes": [
+
+"Resumo, tema e intenção são fiéis ao texto e coerentes entre si.",
+
+"Linguagem clara, objetiva e de fácil compreensão.",
+
+"Não inventa informações nem atribui significados sem fundamento.",
+
+"Ideias principais refletem corretamente o argumento central do trecho."
+
+],
+
+"pontos_fracos": [
+
+"Mantém 'Al' em vez de corrigir para 'AI', propagando erro de OCR.",
+
+"Omite detalhes relevantes: tradução de poesia e epígrafes, referentes culturais, citação de Yu e o exemplo do romance de Nathalie Sarraute.",
+
+"Intenção do autor é pouco específica ('provoca reflexão') e as ideias principais são redundantes entre si.",
+
+"Não fornece tradução nem contexto, embora o texto esteja em inglês.",
+
+"Não menciona a ressalva de que a IA é útil para pesquisa e tradução rápida, o que equilibra o argumento."
+
+],
+
+"score_final": 4
+
+}
+----
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é a seção de resultados empíricos de um artigo sobre análise literária com IA, descrevendo ferramentas, infraestrutura e dataset. A interpretação é fiel e clara no que cobre (Python 3.9, TensorFlow, PyTorch, bibliotecas de PLN), sem invenções. Porém só aborda o primeiro parágrafo: omite o dataset (mais de 50.000 textos, fontes, gêneros, período), as métricas, o hardware e a divisão 70/15/15. 'Narrador' é inadequado, e tema e intenção são circulares.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Resumo fiel ao início do trecho: implementação em Python 3.9 com frameworks de aprendizado profundo e PLN.",
+"Ideias principais corretas e fundamentadas (Python 3.9, TensorFlow, PyTorch, Hugging Face, NLTK, SpaCy).",
+"Não inventa informações e usa linguagem clara e objetiva.",
+"Campos do JSON bem estruturados, apesar do ruído do OCR."
+],
+"pontos_fracos": [
+"Ignora a segunda metade do trecho: dataset de mais de 50.000 textos (Project Gutenberg, Goodreads, JSTOR, ACL Anthology), gêneros, período e pré-processamento.",
+"Omite as métricas de avaliação (acurácia de sentimento, F1-score, diversidade lexical, consistência temática) e a divisão 70/15/15.",
+"Não menciona o hardware (RTX 3090, 64GB RAM) nem o tempo de cerca de 15 horas de treinamento.",
+"Ideias principais limitadas a listas de ferramentas, sem destacar os modelos BERT, GPT e T5 nem as bibliotecas de sentimento e visualização.",
+"Tema e intenção do autor são idênticos e circulares ('descrever a implementação'), e 'narrador' é termo impróprio para um artigo científico.",
+"Não contextualiza o tipo de texto (seção de resultados empíricos de artigo acadêmico), deixa contexto externo como 'Nenhum' e mantém o textoOriginal com ruídos de OCR sem sinalizar."
+],
+"score_final": 3
+}
+
+{"scores":{"fidelidade":4,"coerencia":3,"precisao":3,"clareza":4,"completude":2,"utilidade":2},"justificativa":"O trecho é a seção de resultados empíricos de um artigo técnico (ambiente, bibliotecas, hardware e conjunto de dados). A interpretação é fiel ao início (Python 3.9, TensorFlow, PyTorch, bibliotecas de PLN), mas cobre só o primeiro parágrafo e omite o dataset, as métricas e a divisão treino/validação/teste. Chama o autor de 'narrador' e tema e intenção são circulares. Erros do OCR não foram penalizados.","veredito_final":"Aprovado","pontos_fortes":["Linguagem clara e objetiva, sem inventar conteúdo.","Reproduz com fidelidade as ferramentas citadas: Python 3.9, TensorFlow, PyTorch, Hugging Face Transformers, NLTK e SpaCy.","Não propaga o ruído do OCR (trechos ilegíveis) para a interpretação."],"pontos_fracos":["Cobre apenas a primeira metade do trecho e ignora o conjunto de dados, que ocupa grande parte do texto: mais de 50.000 textos, fontes (Project Gutenberg, Goodreads, JSTOR, ACL Anthology), gêneros e período do século XVI ao XXI.","Omite a divisão dos dados (70% treino, 15% validação, 15% teste), o pré-processamento e os conjuntos de sentimento e estilo (SST-2, IMDB, PAN).","Não menciona o hardware (RTX 3090, 64GB de RAM), o tempo de cerca de 15 horas nem as métricas de avaliação (acurácia de sentimento, F1, diversidade lexical, consistência temática).","Chama o autor de 'narrador', impreciso em artigo científico; tema e intenção do autor são idênticos e circulares ('implementação de um modelo de análise literária').","Ideias principais são uma lista de ferramentas, sem explicar sua função (tokenização, POS tagging, NER, análise de sentimento); 'contextoExterno' ficou como 'Nenhum', embora o texto permita relacionar à seção de resultados do modelo LINA."],"score_final":3}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O trecho é a seção de resultados empíricos de um artigo sobre análise literária com IA, descrevendo ferramentas, ambiente computacional, dataset e divisão dos dados. A interpretação é fiel no que cita (Python 3.9, TensorFlow, PyTorch, bibliotecas de PLN), sem invenções. Porém, cobre só o primeiro parágrafo: omite o hardware, as métricas, o corpus (50.000 textos, fontes, período), o pré-processamento e a divisão 70/15/15. O tema é genérico, há redundância e o termo 'narrador' é inadequado. O ruído do OCR não explica as omissões.",
+"veredito_final": "Reprovado",
+"pontos_fortes": [
+"Reproduz com fidelidade as tecnologias citadas: Python 3.9, TensorFlow, PyTorch, Hugging Face Transformers, NLTK e SpaCy.",
+"Linguagem clara, objetiva e bem estruturada em JSON, sem inventar contexto externo.",
+"Tema e intenção do autor são coerentes com o caráter descritivo e metodológico do trecho.",
+"Declara 'Nenhum' em contexto externo de forma honesta."
+],
+"pontos_fracos": [
+"Cobre apenas o início do trecho e ignora a descrição do dataset: mais de 50.000 textos de Project Gutenberg, Goodreads, JSTOR e ACL Anthology, do século XVI ao XXI.",
+"Omite o ambiente computacional (GPU NVIDIA RTX 3090, 64GB de RAM, Ubuntu 20.04) e o tempo de cerca de 15 horas de treinamento.",
+"Não menciona as métricas de avaliação (acurácia de sentimento, F1-score, diversidade lexical, consistência temática) nem as ferramentas de sentimento (TextBlob, VADER, SST-2, IMDB).",
+"Omite o pré-processamento (remoção de metadados, UTF-8, JSON) e a divisão dos dados em treino, validação e teste (70%, 15%, 15%).",
+"Não cita os modelos BERT, GPT e T5, e as ideias principais são todas sobre ferramentas, sem síntese do método experimental.",
+"Tema e intenção do autor são idênticos e genéricos; 'narrador' é inadequado para um artigo científico; não há tradução do inglês para o leitor lusófono nem alerta sobre o ruído do OCR (incluindo o título 'Empirical Results' tratado como descrição de implementação)."
+],
+"score_final": 2
+}
+
+{
+"scores": {
+"fidelidade": 4,
+"coerencia": 4,
+"precisao": 3,
+"clareza": 4,
+"completude": 2,
+"utilidade": 2
+},
+"justificativa": "O texto é a seção de resultados empíricos de um artigo sobre um modelo de análise literária (LINA), com a configuração técnica e o conjunto de dados. A interpretação é fiel e clara no que cobre (Python 3.9, TensorFlow, PyTorch, bibliotecas de PLN), mas restringe-se ao início do trecho. Omite os modelos (BERT, GPT, T5), o hardware, o corpus (mais de 50.000 textos), as fontes, a divisão 70/15/15 e as métricas. Chama o autor de 'narrador', e a intenção apenas repete o resumo. Sem tradução nem contexto.",
+"veredito_final": "Aprovado",
+"pontos_fortes": [
+"Identifica corretamente o assunto central: a implementação do modelo de análise literária em Python com frameworks de aprendizado profundo e PLN.",
+"Ideias principais corretas e sem invenções: Python 3.9, TensorFlow, PyTorch, Hugging Face, NLTK e SpaCy.",
+"Linguagem clara, objetiva e bem estruturada.",
+"Não é prejudicada pelos erros de OCR, que não alteram o sentido geral."
+],
+"pontos_fracos": [
+"Cobre apenas o primeiro parágrafo e ignora quase todo o conjunto de dados: corpus de mais de 50.000 textos, fontes (Project Gutenberg, Goodreads, JSTOR, ACL Anthology), gêneros e períodos.",
+"Omite a divisão dos dados (70% treino, 15% validação, 15% teste) e as métricas de avaliação (acurácia de sentimento, F1, diversidade lexical, consistência temática).",
+"Não cita os modelos Transformer usados (BERT, GPT, T5) nem o hardware (RTX 3090, 64GB RAM, cerca de 15 horas de treinamento).",
+"A intenção do autor apenas repete o resumo e o tema, sem explicar o propósito da seção, que é documentar a configuração experimental e os dados para a avaliação do modelo.",
+"Chama o autor de 'narrador', imprecisão em um artigo científico, e usa o título 'Empirical Results' sem explicar que a seção trata de configuração e dados, não de resultados.",
+"Não traduz nem contextualiza o texto em inglês (contextoExterno 'Nenhum'), o que reduz a utilidade para o leitor."
+],
+"score_final": 3
+}
+
+{
+
+"scores": {
+
+"fidelidade": 3,
+
+"coerencia": 4,
+
+"precisao": 2,
+
+"clareza": 4,
+
+"completude": 2,
+
+"utilidade": 2
+
+},
+
+"justificativa": "A interpretação resume corretamente o início do texto (Python 3.9, TensorFlow, PyTorch, bibliotecas de PLN), mas ignora grande parte do conteúdo: hardware, tempo de treinamento, composição do dataset (50 mil textos, fontes, divisão 70/15/15) e métricas. Chamar o 'narrador' é impreciso, pois o trecho é de artigo científico. O tema e a intenção apenas repetem o resumo. Não há tradução nem contexto, embora o texto esteja em inglês.","veredito_final": "Reprovado",
+
+"pontos_fortes": [
+
+"As ideias listadas correspondem ao texto e não há informações inventadas.",
+
+"A linguagem é clara, objetiva e coerente com o conteúdo abordado.",
+
+"Identifica corretamente as principais tecnologias (Python 3.9, TensorFlow, PyTorch, Hugging Face, NLTK, SpaCy)."
+
+],
+
+"pontos_fracos": [
+
+"Omite dataset, hardware, tempo de treinamento, métricas e divisão dos dados, que são a maior parte do trecho.",
+
+"Usa 'narrador', termo de texto literário, em um artigo técnico, e não reconhece a seção 'Empirical Results'.",
+
+"Tema e intenção do autor são tautológicos e rasos; não mencionam a avaliação empírica nem o corpus.",
+
+"Não fornece tradução do texto em inglês nem contexto, deixando 'contextoExterno' e 'observacoes' vazios.",
+
+"Reproduz 'Transfonmer' (erro de OCR) sem corrigir para 'Transformer'."
+
+],
+
+"score_final": 2
+
+}
+----
